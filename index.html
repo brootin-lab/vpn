@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>زاش VPN</title>
+<meta name="description" content="سيرفرات VPN مجانية مفحوصة للآيفون. Free checked VPN servers for iPhone.">
+<meta name="theme-color" content="#0F0F10"><meta name="apple-mobile-web-app-title" content="ZASH VPN"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box;margin:0;min-width:0}
+body{background:#0F0F10;color:#F6F1E6;font:16px/1.6 "Segoe UI",-apple-system,"SF Arabic",Tahoma,sans-serif;min-height:100vh}
+.w{max-width:620px;margin:auto;padding:0 max(18px,env(safe-area-inset-left)) calc(28px + env(safe-area-inset-bottom))}
+header{background:#0A0A0B;border-bottom:1px solid #35312A;padding-top:env(safe-area-inset-top)}
+header .w{display:flex;align-items:center;gap:10px;padding-block:9px}
+header img{width:34px;height:34px}header b{font-size:18px;flex:1}
+button,.b{font:inherit;color:inherit;cursor:pointer;border:1px solid #5C5341;background:#292622;border-radius:8px;min-height:44px;padding:7px 16px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;text-align:center}
+button:active,.b:active{background:#40331A}:focus-visible{outline:3px solid #F3D48A;outline-offset:2px}
+.gold{background:#E3B341;border-color:#E3B341;color:#2B1F03;font-weight:600}.gold:active{background:#C98F1E}
+.route{position:relative;direction:ltr;max-width:400px;margin:18px auto 0}
+.route svg{display:block;width:100%}.route span{position:absolute;font-size:15px;color:#D6CDB9}
+#you{left:7%;top:0}#far{right:7%;bottom:0}
+#go{position:absolute;left:50%;top:50%;width:28%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;padding:0;background:#E3B341;border:0;color:#2B1F03}
+#go:active{background:#C98F1E}#go svg{width:52%}
+h1{font-size:30px;line-height:1.25;text-align:center;color:#F3D48A;font-weight:600;margin-top:14px}
+#sub{text-align:center;color:#B5AD9C;margin-top:4px;text-wrap:balance}
+h2{font-size:20px;font-weight:600;margin:34px 0 8px}
+ol{list-style:none;padding:0;counter-reset:n}
+ol li{counter-increment:n;display:grid;grid-template-columns:34px 1fr;gap:2px 12px;padding:13px 0;border-bottom:1px solid #26231E}
+ol li:before{content:counter(n);width:32px;height:32px;border-radius:50%;background:#40331A;color:#F3D48A;font-weight:600;display:grid;place-items:center}
+ol .b{margin-top:8px}
+.r{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 14px;padding:12px 0;border-bottom:1px solid #26231E}
+.r small{color:#B5AD9C;font-size:14px;display:block}.r i{display:block;height:5px;border-radius:3px;background:#2A2722;margin-top:6px;max-width:190px}.r i u{display:block;height:100%;border-radius:3px;background:#E3B341}
+details{border-bottom:1px solid #26231E;padding:12px 0}summary{cursor:pointer;font-weight:600;min-height:28px}details p{color:#D6CDB9;margin-top:6px}
+.note{background:#1D1C1B;border-radius:8px;padding:12px 15px;color:#D6CDB9;font-size:15px;margin-top:26px}
+footer{color:#B5AD9C;font-size:14px;margin-top:26px;text-align:center}
+</style>
+</head>
+<body>
+<header><div class="w"><img src="icon.png" alt=""><b data-t="name"></b><button id="lang"></button></div></header>
+<main class="w">
+<div class="route"><svg viewBox="0 0 382 308" aria-hidden="true"><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="40" y1="40" x2="340" y2="270"><stop stop-color="#F8DC8C"/><stop offset="1" stop-color="#C98F1E"/></linearGradient></defs>
+<path d="M44 62H338L44 246H338" fill="none" stroke="url(#g)" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44" cy="62" r="13" fill="#FFF0C4"/><circle cx="338" cy="246" r="13" fill="#FFF0C4"/><circle cx="191" cy="154" r="64" fill="#0F0F10"/></svg>
+<span id="you" data-t="you"></span><span id="far"></span>
+<button id="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg></button></div>
+<h1 data-t="add"></h1><p id="sub" role="status"></p>
+<h2 data-t="how"></h2>
+<ol><li><div><b data-t="s1"></b><br><a class="b" href="https://apps.apple.com/app/openvpn-connect/id590379981" data-t="store"></a></div></li><li><div data-t="s2"></div></li><li><div data-t="s3"></div></li></ol>
+<h2 data-t="all"></h2><div id="list"></div>
+<h2 data-t="help"></h2><div id="faq"></div>
+<p class="note" data-t="note"></p>
+<footer><p data-t="by"></p></footer>
+</main>
+<script>
+{
+const T={
+ar:{name:'زاش VPN',lang:'English',you:'جهازك',add:'أضف أسرع سيرفر',how:'أول مرة؟ ثلاث خطوات',s1:'نزّل تطبيق OpenVPN Connect المجاني',store:'افتح App Store',s2:'ارجع هنا واضغط الزر الذهبي. من قائمة المشاركة اختر OpenVPN، ثم اضغط ADD.',s3:'شغّل المفتاح بجانب السيرفر، ووافق على إضافة VPN للآيفون.',all:'السيرفرات المفحوصة',help:'إذا واجهتك مشكلة',
+note:'السيرفرات من مشروع VPN Gate، يديرها متطوعون وتحتفظ بسجلات. لا تستخدمها للبنك أو الحسابات المهمة.',by:'تطوير محمد الحراصي',get:'إضافة',mb:'ميجا',ok:(g,a)=>g===a?`نجح في كل الفحوصات (${a})`:`نجح في ${g} من ${a} فحوصات`,wait:'يجلب السيرفرات…',bad:'تعذّر جلب السيرفرات. تأكد من الإنترنت ثم حدّث الصفحة.',on:'آخر فحص',saved:'تم تنزيل الملف. افتحه من التنزيلات، ثم شاركه مع OpenVPN.',
+faq:[['ظهر Authentication Failed','السيرفر مشغول أو رفض الدخول الآن. جرّب سيرفرًا آخر من القائمة.'],['متصل، لكن المواقع لا تفتح','أوقف المفتاح وجرّب سيرفرًا آخر. وإذا كان الملف قديمًا، احذفه وأضف ملفًا جديدًا من هنا.'],['نزل الملف ولم يفتح التطبيق','افتح تطبيق الملفات، ثم التنزيلات. اضغط مطولًا على الملف، ثم مشاركة، ثم OpenVPN.'],['كيف أضع الصفحة في الشاشة الرئيسية؟','من زر المشاركة في Safari اختر «إضافة إلى الشاشة الرئيسية».']]},
+en:{name:'ZASH VPN',lang:'العربية',you:'Your device',add:'Add the fastest server',how:'First time? Three steps',s1:'Get the free OpenVPN Connect app',store:'Open the App Store',s2:'Come back here and press the gold button. Choose OpenVPN in the share menu, then press ADD.',s3:'Turn on the switch next to the server and allow the VPN on your iPhone.',all:'Checked servers',help:'If something goes wrong',
+note:'The servers belong to the VPN Gate project. Volunteers run them and keep logs. Do not use them for banking or important accounts.',by:'Developed by Mohammed Al Harrasi',get:'Add',mb:'Mbps',ok:(g,a)=>g===a?`Passed every check (${a})`:`Passed ${g} of ${a} checks`,wait:'Getting the servers…',bad:'Could not get the servers. Check your internet, then reload the page.',on:'Last check',saved:'The file is downloaded. Open it from Downloads, then share it with OpenVPN.',
+faq:[['It says Authentication Failed','The server is busy or refused for now. Try another one from the list.'],['Connected, but websites do not open','Turn the switch off and try another server. If the file is old, delete it and add a new one from here.'],['The file downloaded but the app did not open','Open the Files app, then Downloads. Hold the file, then choose Share, then OpenVPN.'],['How do I put this page on my Home Screen?','Press Share in Safari, then choose Add to Home Screen.']]}};
+const $=id=>document.getElementById(id),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+let L='ar',data,state='wait';try{L=localStorage.getItem('zash-lang')||'ar'}catch{}
+const place=s=>new Intl.DisplayNames([L],{type:'region'}).of(s.cc)+' '+s.n;
+async function take(s){
+  const url='profiles/'+encodeURIComponent(s.file);
+  try{const r=await fetch(url,{cache:'no-cache'});if(!r.ok)throw 0;const f=new File([await r.blob()],s.file,{type:'application/x-openvpn-profile'});
+    if(/iPhone|iPad|Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1&&navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f]});return}
+  }catch(x){if(x&&x.name==='AbortError')return}
+  const a=el('a');a.href=url;a.download=s.file;document.body.append(a);a.click();a.remove();state='saved';sub();
+}
+function when(){return new Intl.DateTimeFormat(L==='ar'?'ar-OM-u-nu-latn':'en-GB',{day:'numeric',month:'long',hour:'numeric',minute:'2-digit',hour12:true}).format(new Date(data.checked))}
+function sub(){const t=T[L];$('sub').textContent=state==='ready'?t.on+': '+when():t[state]}
+function draw(){
+  const t=T[L];document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr';document.title=t.name;$('lang').textContent=t.lang;
+  for(const e of document.querySelectorAll('[data-t]'))e.textContent=t[e.dataset.t];$('go').setAttribute('aria-label',t.add);sub();
+  $('faq').replaceChildren(...t.faq.map(([q,a])=>{const d=el('details');d.append(el('summary','',q),el('p','',a));return d}));
+  $('list').replaceChildren();$('go').disabled=!data;if(!data)return;const top=Math.max(...data.servers.map(s=>s.mbps));
+  $('far').textContent=place(data.servers[0]);$('far').dir=$('you').dir=document.documentElement.dir;
+  $('list').append(...data.servers.map((s,i)=>{const r=el('div','r'),d=el('div'),b=el('button',i?'':'gold',t.get),bar=el('i'),u=el('u');u.style.width=Math.max(6,s.mbps/top*100)+'%';bar.append(u);b.setAttribute('aria-label',t.get+' '+place(s));b.onclick=()=>take(s);d.append(el('b','',place(s)),el('small','',Math.round(s.mbps)+' '+t.mb+' · '+t.ok(s.good,s.all)),bar);r.append(d,b);return r}));
+}
+$('lang').onclick=()=>{L=L==='ar'?'en':'ar';try{localStorage.setItem('zash-lang',L)}catch{}draw()};
+$('go').onclick=()=>data&&take(data.servers[0]);draw();
+fetch('servers.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{data=d;state='ready'}).catch(()=>{state='bad'}).finally(draw);
+}
+</script>
+</body>
+</html>
