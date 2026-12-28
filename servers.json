@@ -1,93 +1,93 @@
 {
- "checked": "2026-12-28T03:37:43Z",
+ "checked": "2026-12-28T16:33:54Z",
  "servers": [
-  {
-   "cc": "JP",
-   "n": 1,
-   "mbps": 22.1,
-   "good": 7,
-   "all": 7,
-   "file": "ZASH-Japan-1.ovpn"
-  },
-  {
-   "cc": "JP",
-   "n": 2,
-   "mbps": 19.5,
-   "good": 7,
-   "all": 7,
-   "file": "ZASH-Japan-2.ovpn"
-  },
   {
    "cc": "KR",
    "n": 1,
-   "mbps": 19.4,
-   "good": 7,
-   "all": 7,
+   "mbps": 16.0,
+   "good": 8,
+   "all": 8,
    "file": "ZASH-Korea-1.ovpn"
   },
   {
    "cc": "KR",
    "n": 2,
-   "mbps": 17.8,
-   "good": 7,
-   "all": 7,
+   "mbps": 15.2,
+   "good": 8,
+   "all": 8,
    "file": "ZASH-Korea-2.ovpn"
   },
   {
    "cc": "KR",
    "n": 3,
-   "mbps": 17.5,
-   "good": 7,
-   "all": 7,
+   "mbps": 15.0,
+   "good": 8,
+   "all": 8,
    "file": "ZASH-Korea-3.ovpn"
-  },
-  {
-   "cc": "JP",
-   "n": 3,
-   "mbps": 16.6,
-   "good": 7,
-   "all": 7,
-   "file": "ZASH-Japan-3.ovpn"
   },
   {
    "cc": "KR",
    "n": 4,
-   "mbps": 16.2,
-   "good": 7,
-   "all": 7,
+   "mbps": 14.7,
+   "good": 8,
+   "all": 8,
    "file": "ZASH-Korea-4.ovpn"
   },
   {
    "cc": "JP",
+   "n": 1,
+   "mbps": 9.9,
+   "good": 6,
+   "all": 6,
+   "file": "ZASH-Japan-1.ovpn"
+  },
+  {
+   "cc": "JP",
+   "n": 2,
+   "mbps": 16.1,
+   "good": 3,
+   "all": 3,
+   "file": "ZASH-Japan-2.ovpn"
+  },
+  {
+   "cc": "JP",
+   "n": 3,
+   "mbps": 12.6,
+   "good": 3,
+   "all": 3,
+   "file": "ZASH-Japan-3.ovpn"
+  },
+  {
+   "cc": "JP",
    "n": 4,
-   "mbps": 15.7,
-   "good": 7,
-   "all": 7,
+   "mbps": 6.5,
+   "good": 3,
+   "all": 3,
    "file": "ZASH-Japan-4.ovpn"
   },
   {
-   "cc": "SA",
+   "cc": "VE",
    "n": 1,
-   "mbps": 5.4,
-   "good": 7,
-   "all": 7,
-   "file": "ZASH-Saudi-1.ovpn"
-  },
-  {
-   "cc": "US",
-   "n": 1,
-   "mbps": 3.9,
-   "good": 2,
-   "all": 2,
-   "file": "ZASH-USA-1.ovpn"
+   "mbps": 21.2,
+   "good": 1,
+   "all": 1,
+   "file": "ZASH-VE-1.ovpn"
   },
   {
    "cc": "TH",
    "n": 1,
-   "mbps": 5.7,
-   "good": 6,
-   "all": 7,
+   "mbps": 11.0,
+   "good": 1,
+   "all": 1,
    "file": "ZASH-Thailand-1.ovpn"
+  },
+  {
+   "cc": "TH",
+   "n": 2,
+   "mbps": 11.1,
+   "good": 7,
+   "all": 8,
+   "file": "ZASH-Thailand-2.ovpn"
   }
  ]
 }
