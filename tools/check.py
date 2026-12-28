@@ -29,11 +29,15 @@ def one(job):
         if not me: r['why'] = log.strip().split('\n')[-1][-120:]; return r
         r['state'] = 'empty'; ip = me[1]
         subprocess.run(['ip', 'route', 'add', 'default', 'dev', dev, 'table', table], check=True); subprocess.run(['ip', 'rule', 'add', 'from', ip, 'table', table], check=True)
-        get = lambda url, out, t: subprocess.run(['curl', '-4', '-s', '--interface', ip, '-m', str(t), '-o', out, '-w', '%{http_code} %{speed_download}', url], capture_output=True, text=True).stdout.split()
+        get = lambda url, out, t: subprocess.run(['curl', '-4', '-s', '-r', '0-4999999', '--interface', ip, '-m', str(t), '-o', out, '-w', '%{http_code} %{speed_download}', url], capture_output=True, text=True).stdout.split()
         try:
             a = get('https://www.google.com/generate_204', '/dev/null', 12)
             if a and a[0] == '204':
-                b = get('https://speed.cloudflare.com/__down?bytes=5000000', '/dev/null', 12); r['state'] = 'works'; r['mbps'] = round(float(b[1]) * 8 / 1e6, 1) if len(b) > 1 and b[0] == '200' else 0
+r['state'] = 'works'; r['mbps'] = 0; r['speed'] = ''
+                # The first site turns some addresses away, so another one gives the speed then.
+                for url in ('https://speed.cloudflare.com/__down?bytes=5000000', 'https://dl.google.com/android/repository/platform-tools_r35.0.2-linux.zip'):
+                    b = get(url, '/dev/null', 12); r['speed'] += ' ' + (b[0] if b else '-')
+                    if len(b) > 1 and b[0] in ('200', '206'): r['mbps'] = round(float(b[1]) * 8 / 1e6, 1); break
         finally: subprocess.run(['ip', 'rule', 'del', 'from', ip, 'table', table])
         return r
     finally:
@@ -51,5 +55,5 @@ if __name__ == '__main__':
         r = done.get(k, {}); ok = r.get('state') == 'works'; old = pool.get(k, {})
         if not ok and 'w' not in old.get('log', '')[-5:]: pool.pop(k, None); continue
         pool[k] = dict({f: s[f] for f in ('ip', 'port', 'proto', 'cc')}, mbps=r['mbps'] if ok else old['mbps'], log=(old.get('log', '') + 'wx'[not ok])[-12:])
-    for k, r in sorted(done.items(), key=lambda i: (i[1]['state'] != 'works', -i[1].get('mbps', 0))): print(r['state'].ljust(8), r['cc'], k, r.get('mbps', ''), pool.get(k, {}).get('log', ''))
+    for k, r in sorted(done.items(), key=lambda i: (i[1]['state'] != 'works', -i[1].get('mbps', 0))): print(r['state'].ljust(8), r['cc'], k, r.get('mbps', ''), pool.get(k, {}).get('log', ''), r.get('speed', ''))
     json.dump(pool, open(sys.argv[1], 'w'), indent=1)
