@@ -5,7 +5,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 8.8,
-  "log": "wwwwwxxxx"
+  "log": "wwwwwxxxxx"
  },
  "180.29.42.201:1822": {
   "ip": "180.29.42.201",
@@ -13,7 +13,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 16.6,
-  "log": "wxxwwxxwx"
+  "log": "wxxwwxxwxx"
  },
  "1.225.217.52:995": {
   "ip": "1.225.217.52",
@@ -21,23 +21,23 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 14.7,
-  "log": "wwwwwwwwx"
+  "log": "wwwwwwwwxx"
  },
  "121.162.34.104:995": {
   "ip": "121.162.34.104",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 16.0,
-  "log": "wwwwwwwwx"
+  "mbps": 0.5,
+  "log": "wwwwwwwwxw"
  },
  "219.100.37.59:443": {
   "ip": "219.100.37.59",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 17.3,
-  "log": "wxxwxxxxx"
+  "mbps": 9.2,
+  "log": "wxxwxxxxxw"
  },
  "121.186.118.191:1934": {
   "ip": "121.186.118.191",
@@ -45,7 +45,7 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 15.2,
-  "log": "wwxxxwxwx"
+  "log": "wwxxxwxwxx"
  },
  "220.123.97.183:1831": {
   "ip": "220.123.97.183",
@@ -53,23 +53,23 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 19.0,
-  "log": "wwwwwxwxx"
+  "log": "wwwwwxwxxx"
  },
  "220.126.82.49:1666": {
   "ip": "220.126.82.49",
   "port": 1666,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.7,
-  "log": "wwwwwwwww"
+  "mbps": 15.4,
+  "log": "wwwwwwwwww"
  },
  "59.2.187.97:995": {
   "ip": "59.2.187.97",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.1,
-  "log": "wwwwwwwww"
+  "mbps": 16.4,
+  "log": "wwwwwwwwww"
  },
  "114.190.203.143:1250": {
   "ip": "114.190.203.143",
@@ -77,7 +77,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 15.7,
-  "log": "wwwwwwwxx"
+  "log": "wwwwwwwxxx"
  },
  "124.63.94.175:1388": {
   "ip": "124.63.94.175",
@@ -85,15 +85,15 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 14.1,
-  "log": "wwxwwwwxx"
+  "log": "wwxwwwwxxx"
  },
  "42.126.231.177:1286": {
   "ip": "42.126.231.177",
   "port": 1286,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wxwwwwwxw"
+  "mbps": 8.5,
+  "log": "wxwwwwwxww"
  },
  "219.100.37.19:443": {
   "ip": "219.100.37.19",
@@ -101,7 +101,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0,
-  "log": "wxwwwwxxw"
+  "log": "wxwwwwxxwx"
  },
  "219.100.37.91:443": {
   "ip": "219.100.37.91",
@@ -109,7 +109,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 15.7,
-  "log": "wxwxwwxww"
+  "log": "wxwxwwxwwx"
  },
  "219.100.37.96:443": {
   "ip": "219.100.37.96",
@@ -117,7 +117,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 9.9,
-  "log": "wwwxwwxww"
+  "log": "wwwxwwxwwx"
  },
  "61.41.230.185:1657": {
   "ip": "61.41.230.185",
@@ -125,23 +125,23 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 9.5,
-  "log": "wwxwwwwwx"
+  "log": "wwxwwwwwxx"
  },
  "115.140.150.214:1853": {
   "ip": "115.140.150.214",
   "port": 1853,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 2.3,
-  "log": "wwwwwwwww"
+  "mbps": 0.4,
+  "log": "wwwwwwwwww"
  },
  "120.29.134.202:1535": {
   "ip": "120.29.134.202",
   "port": 1535,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 15.0,
-  "log": "wwwwwwwww"
+  "mbps": 12.1,
+  "log": "wwwwwwwwww"
  },
  "219.100.37.29:443": {
   "ip": "219.100.37.29",
@@ -149,15 +149,15 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 13.6,
-  "log": "wxwxwxwxx"
+  "log": "wxwxwxwxxx"
  },
  "219.100.37.161:443": {
   "ip": "219.100.37.161",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wwxxwwwxw"
+  "mbps": 1.0,
+  "log": "wwxxwwwxww"
  },
  "126.108.81.140:1210": {
   "ip": "126.108.81.140",
@@ -165,15 +165,15 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 1.0,
-  "log": "wxwwwwwwx"
+  "log": "wxwwwwwwxx"
  },
  "126.108.192.48:1671": {
   "ip": "126.108.192.48",
   "port": 1671,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wwwxwwxwx"
+  "mbps": 2.7,
+  "log": "wwwxwwxwxw"
  },
  "175.131.94.111:1323": {
   "ip": "175.131.94.111",
@@ -181,7 +181,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 1.5,
-  "log": "wwwwwxwxx"
+  "log": "wwwwwxwxxx"
  },
  "188.54.10.63:992": {
   "ip": "188.54.10.63",
@@ -189,31 +189,31 @@
   "proto": "tcp",
   "cc": "SA",
   "mbps": 5.4,
-  "log": "wwwwwwwxx"
+  "log": "wwwwwwwxxx"
  },
  "114.16.4.155:1255": {
   "ip": "114.16.4.155",
   "port": 1255,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 2.7,
-  "log": "wwwwwxxwx"
+  "mbps": 0,
+  "log": "wwwwwxxwxw"
  },
  "126.126.235.160:1851": {
   "ip": "126.126.235.160",
   "port": 1851,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 8.0,
-  "log": "wwwwwxxww"
+  "mbps": 2.5,
+  "log": "wwwwwxxwww"
  },
  "221.158.213.241:1833": {
   "ip": "221.158.213.241",
   "port": 1833,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 6.2,
-  "log": "wwwwwxwww"
+  "mbps": 4.1,
+  "log": "wwwwwxwwww"
  },
  "211.135.74.217:1582": {
   "ip": "211.135.74.217",
@@ -221,7 +221,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0.6,
-  "log": "wwwwwwwxx"
+  "log": "wwwwwwwxxx"
  },
  "112.70.251.160:1955": {
   "ip": "112.70.251.160",
@@ -229,7 +229,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 9.4,
-  "log": "wxwxwxxxx"
+  "log": "wxwxwxxxxx"
  },
  "126.95.42.142:1906": {
   "ip": "126.95.42.142",
@@ -237,31 +237,23 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 19.5,
-  "log": "wwwwwwwxx"
+  "log": "wwwwwwwxxx"
  },
  "219.100.37.7:443": {
   "ip": "219.100.37.7",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wwxwxwwxw"
+  "mbps": 13.7,
+  "log": "wwxwxwwxww"
  },
  "122.128.130.21:1585": {
   "ip": "122.128.130.21",
   "port": 1585,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 0,
-  "log": "wxwxxwwxw"
- },
- "116.82.127.94:1762": {
-  "ip": "116.82.127.94",
-  "port": 1762,
-  "proto": "tcp",
-  "cc": "JP",
-  "mbps": 15.3,
-  "log": "wwwwxxxxx"
+  "mbps": 12.4,
+  "log": "wxwxxwwxww"
  },
  "219.100.37.14:443": {
   "ip": "219.100.37.14",
@@ -269,7 +261,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 22.1,
-  "log": "wwwwwwwxx"
+  "log": "wwwwwwwxxx"
  },
  "219.100.37.116:443": {
   "ip": "219.100.37.116",
@@ -277,7 +269,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0,
-  "log": "wxwwwwxwx"
+  "log": "wxwwwwxwxx"
  },
  "121.148.249.137:995": {
   "ip": "121.148.249.137",
@@ -285,7 +277,7 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 18.5,
-  "log": "wwwwxwwxx"
+  "log": "wwwwxwwxxx"
  },
  "112.144.58.207:995": {
   "ip": "112.144.58.207",
@@ -293,7 +285,7 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 15.5,
-  "log": "wwwwwxwxx"
+  "log": "wwwwwxwxxx"
  },
  "218.152.228.104:1556": {
   "ip": "218.152.228.104",
@@ -301,7 +293,7 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 16.2,
-  "log": "wwwwwwwxx"
+  "log": "wwwwwwwxxx"
  },
  "157.5.27.249:995": {
   "ip": "157.5.27.249",
@@ -309,7 +301,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 4.0,
-  "log": "wwwwwwwxx"
+  "log": "wwwwwwwxxx"
  },
  "219.100.37.31:443": {
   "ip": "219.100.37.31",
@@ -317,7 +309,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0,
-  "log": "wxxxwxwxw"
+  "log": "wxxxwxwxwx"
  },
  "58.235.25.104:1897": {
   "ip": "58.235.25.104",
@@ -325,7 +317,7 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 17.8,
-  "log": "wwwwwwwxx"
+  "log": "wwwwwwwxxx"
  },
  "60.103.240.103:1855": {
   "ip": "60.103.240.103",
@@ -333,23 +325,23 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 17.7,
-  "log": "wxxxxwwxx"
+  "log": "wxxxxwwxxx"
  },
  "219.100.37.113:443": {
   "ip": "219.100.37.113",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 9.9,
-  "log": "wxwxwxwxx"
+  "mbps": 8.0,
+  "log": "wxwxwxwxxw"
  },
  "203.228.110.251:1346": {
   "ip": "203.228.110.251",
   "port": 1346,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 19.1,
-  "log": "wwwwwwxww"
+  "mbps": 16.9,
+  "log": "wwwwwwxwww"
  },
  "210.20.198.115:1472": {
   "ip": "210.20.198.115",
@@ -357,23 +349,23 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 3.3,
-  "log": "wwwwwwwxx"
+  "log": "wwwwwwwxxx"
  },
  "114.178.90.182:1891": {
   "ip": "114.178.90.182",
   "port": 1891,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wwwwwwwww"
+  "mbps": 12.3,
+  "log": "wwwwwwwwww"
  },
  "210.104.209.157:1230": {
   "ip": "210.104.209.157",
   "port": 1230,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 20.0,
-  "log": "wwwwwwwww"
+  "mbps": 16.9,
+  "log": "wwwwwwwwww"
  },
  "222.118.238.58:995": {
   "ip": "222.118.238.58",
@@ -381,15 +373,15 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 13.8,
-  "log": "wwwwwwwwx"
+  "log": "wwwwwwwwxx"
  },
  "220.77.208.68:1338": {
   "ip": "220.77.208.68",
   "port": 1338,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 11.6,
-  "log": "wwwwwwwww"
+  "mbps": 11.8,
+  "log": "wwwwwwwwww"
  },
  "125.243.131.54:1557": {
   "ip": "125.243.131.54",
@@ -397,15 +389,15 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 11.5,
-  "log": "wwwwwwwxx"
+  "log": "wwwwwwwxxx"
  },
  "112.186.132.248:1672": {
   "ip": "112.186.132.248",
   "port": 1672,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 10.6,
-  "log": "wwwwwxwww"
+  "mbps": 15.1,
+  "log": "wwwwwxwwww"
  },
  "121.105.65.117:995": {
   "ip": "121.105.65.117",
@@ -413,39 +405,39 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 4.6,
-  "log": "wwwwwwwxx"
+  "log": "wwwwwwwxxx"
  },
  "27.130.46.135:1882": {
   "ip": "27.130.46.135",
   "port": 1882,
   "proto": "tcp",
   "cc": "TH",
-  "mbps": 13.3,
-  "log": "wwwwwxwww"
+  "mbps": 12.1,
+  "log": "wwwwwxwwww"
  },
  "219.100.37.165:443": {
   "ip": "219.100.37.165",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 4.0,
-  "log": "wxwxwwxxx"
+  "mbps": 1.1,
+  "log": "wxwxwwxxxw"
  },
  "49.174.213.183:1757": {
   "ip": "49.174.213.183",
   "port": 1757,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 7.8,
-  "log": "wwwwxxxww"
+  "mbps": 11.0,
+  "log": "wwwwxxxwww"
  },
  "121.161.248.70:995": {
   "ip": "121.161.248.70",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 1.8,
-  "log": "wwwwwwwww"
+  "mbps": 1.5,
+  "log": "wwwwwwwwww"
  },
  "118.86.233.224:1845": {
   "ip": "118.86.233.224",
@@ -453,47 +445,47 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0.9,
-  "log": "wwwwwwwxx"
+  "log": "wwwwwwwxxx"
  },
  "219.100.37.219:443": {
   "ip": "219.100.37.219",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wwxxxwxww"
+  "mbps": 5.6,
+  "log": "wwxxxwxwww"
  },
  "211.201.49.79:995": {
   "ip": "211.201.49.79",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 0,
-  "log": "wwwwwwwww"
+  "mbps": 0.4,
+  "log": "wwwwwwwwww"
  },
  "121.165.121.91:995": {
   "ip": "121.165.121.91",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 16.8,
-  "log": "wwwxwwxxw"
+  "mbps": 13.1,
+  "log": "wwwxwwxxww"
  },
  "60.150.170.138:1642": {
   "ip": "60.150.170.138",
   "port": 1642,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0.8,
-  "log": "wwwwwwwww"
+  "mbps": 2.3,
+  "log": "wwwwwwwwww"
  },
  "14.193.160.186:1385": {
   "ip": "14.193.160.186",
   "port": 1385,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wwwwwwwww"
+  "mbps": 0.4,
+  "log": "wwwwwwwwww"
  },
  "1.240.128.118:1323": {
   "ip": "1.240.128.118",
@@ -501,15 +493,15 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 0.1,
-  "log": "wxwwwxxxx"
+  "log": "wxwwwxxxxx"
  },
  "27.137.237.58:1455": {
   "ip": "27.137.237.58",
   "port": 1455,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 2.0,
-  "log": "wwwwwwwww"
+  "mbps": 1.5,
+  "log": "wwwwwwwwww"
  },
  "219.100.37.119:443": {
   "ip": "219.100.37.119",
@@ -517,7 +509,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0,
-  "log": "wwxxxwww"
+  "log": "wwxxxwwwx"
  },
  "219.100.37.126:443": {
   "ip": "219.100.37.126",
@@ -525,7 +517,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0,
-  "log": "wxxwxxwx"
+  "log": "wxxwxxwxx"
  },
  "219.100.37.114:443": {
   "ip": "219.100.37.114",
@@ -533,55 +525,55 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 17.0,
-  "log": "wxxxxwxx"
+  "log": "wxxxxwxxx"
  },
  "219.100.37.17:443": {
   "ip": "219.100.37.17",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wwxwxxxw"
+  "mbps": 5.7,
+  "log": "wwxwxxxww"
  },
  "219.100.37.222:443": {
   "ip": "219.100.37.222",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 3.0,
-  "log": "wwwxwxxx"
+  "mbps": 1.2,
+  "log": "wwwxwxxxw"
  },
  "219.100.37.216:443": {
   "ip": "219.100.37.216",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wxxxwxww"
+  "mbps": 1.6,
+  "log": "wxxxwxwww"
  },
  "219.100.37.30:443": {
   "ip": "219.100.37.30",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 18.0,
-  "log": "wxwxxxxx"
+  "mbps": 1.0,
+  "log": "wxwxxxxxw"
  },
  "219.100.37.127:443": {
   "ip": "219.100.37.127",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wwwxwxww"
+  "mbps": 13.7,
+  "log": "wwwxwxwww"
  },
  "106.150.251.198:1222": {
   "ip": "106.150.251.198",
   "port": 1222,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wxxwxwwx"
+  "mbps": 5.3,
+  "log": "wxxwxwwxw"
  },
  "111.106.171.215:1941": {
   "ip": "111.106.171.215",
@@ -589,7 +581,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0,
-  "log": "wwwwwwwx"
+  "log": "wwwwwwwxx"
  },
  "219.100.37.215:443": {
   "ip": "219.100.37.215",
@@ -597,15 +589,15 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0,
-  "log": "wxwwxwwx"
+  "log": "wxwwxwwxx"
  },
  "219.100.37.169:443": {
   "ip": "219.100.37.169",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wwxwwwxw"
+  "mbps": 2.1,
+  "log": "wwxwwwxww"
  },
  "61.96.70.113:1904": {
   "ip": "61.96.70.113",
@@ -613,23 +605,23 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 10.7,
-  "log": "wxxxwwwx"
+  "log": "wxxxwwwxx"
  },
  "116.220.123.35:995": {
   "ip": "116.220.123.35",
   "port": 995,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0.4,
-  "log": "wwwwxwww"
+  "mbps": 0.1,
+  "log": "wwwwxwwww"
  },
  "211.213.98.231:1764": {
   "ip": "211.213.98.231",
   "port": 1764,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 17.6,
-  "log": "wwwwwwww"
+  "mbps": 15.3,
+  "log": "wwwwwwwww"
  },
  "222.111.230.9:995": {
   "ip": "222.111.230.9",
@@ -637,7 +629,7 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 13.0,
-  "log": "wwwwwwwx"
+  "log": "wwwwwwwxx"
  },
  "182.171.136.48:1346": {
   "ip": "182.171.136.48",
@@ -645,23 +637,23 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 1.8,
-  "log": "wwwwwwxx"
+  "log": "wwwwwwxxx"
  },
  "119.197.211.8:1613": {
   "ip": "119.197.211.8",
   "port": 1613,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.6,
-  "log": "wwwwwwww"
+  "mbps": 16.2,
+  "log": "wwwwwwwww"
  },
  "219.102.84.229:1357": {
   "ip": "219.102.84.229",
   "port": 1357,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 5.9,
-  "log": "wwwxwwww"
+  "mbps": 1.5,
+  "log": "wwwxwwwww"
  },
  "58.98.206.102:1546": {
   "ip": "58.98.206.102",
@@ -669,7 +661,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 6.1,
-  "log": "wwwwwwxx"
+  "log": "wwwwwwxxx"
  },
  "121.107.70.142:1747": {
   "ip": "121.107.70.142",
@@ -677,15 +669,15 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 17.4,
-  "log": "wwwwwwxx"
+  "log": "wwwwwwxxx"
  },
  "222.121.208.155:995": {
   "ip": "222.121.208.155",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.6,
-  "log": "wwwwwwww"
+  "mbps": 16.4,
+  "log": "wwwwwwwww"
  },
  "219.100.37.195:443": {
   "ip": "219.100.37.195",
@@ -693,15 +685,15 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0,
-  "log": "wwwwxww"
+  "log": "wwwwxwwx"
  },
  "1.240.44.87:995": {
   "ip": "1.240.44.87",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.9,
-  "log": "wxxxxww"
+  "mbps": 17.3,
+  "log": "wxxxxwww"
  },
  "118.40.122.139:1840": {
   "ip": "118.40.122.139",
@@ -709,23 +701,23 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 4.9,
-  "log": "wxwwwwx"
+  "log": "wxwwwwxx"
  },
  "60.71.44.227:1917": {
   "ip": "60.71.44.227",
   "port": 1917,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 10.3,
-  "log": "wwwwwww"
+  "mbps": 9.6,
+  "log": "wwwwwwww"
  },
  "126.91.218.92:1270": {
   "ip": "126.91.218.92",
   "port": 1270,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wwwwwww"
+  "mbps": 13.0,
+  "log": "wwwwwwww"
  },
  "70.71.186.74:995": {
   "ip": "70.71.186.74",
@@ -733,7 +725,7 @@
   "proto": "tcp",
   "cc": "CA",
   "mbps": 13.1,
-  "log": "wwxwxxx"
+  "log": "wwxwxxxx"
  },
  "126.34.160.86:1376": {
   "ip": "126.34.160.86",
@@ -741,15 +733,15 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0,
-  "log": "wxxxwx"
+  "log": "wxxxwxx"
  },
  "221.159.176.55:1266": {
   "ip": "221.159.176.55",
   "port": 1266,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 12.7,
-  "log": "wxwxxw"
+  "mbps": 8.0,
+  "log": "wxwxxww"
  },
  "219.100.37.89:443": {
   "ip": "219.100.37.89",
@@ -757,31 +749,31 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 13.5,
-  "log": "wxwwx"
+  "log": "wxwwxx"
  },
  "219.100.37.179:443": {
   "ip": "219.100.37.179",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 14.7,
-  "log": "wwwxx"
+  "mbps": 3.4,
+  "log": "wwwxxw"
  },
  "219.100.37.188:443": {
   "ip": "219.100.37.188",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wxxwx"
+  "mbps": 1.1,
+  "log": "wxxwxw"
  },
  "219.100.37.104:443": {
   "ip": "219.100.37.104",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wwxwx"
+  "mbps": 4.8,
+  "log": "wwxwxw"
  },
  "219.100.37.200:443": {
   "ip": "219.100.37.200",
@@ -789,23 +781,23 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0,
-  "log": "wwxww"
+  "log": "wwxwwx"
  },
  "219.100.37.198:443": {
   "ip": "219.100.37.198",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wxwxw"
+  "mbps": 0.6,
+  "log": "wxwxww"
  },
  "219.100.37.184:443": {
   "ip": "219.100.37.184",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wxxww"
+  "mbps": 0.9,
+  "log": "wxxwww"
  },
  "219.100.37.56:443": {
   "ip": "219.100.37.56",
@@ -813,7 +805,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 7.7,
-  "log": "wxxxx"
+  "log": "wxxxxx"
  },
  "70.79.233.9:995": {
   "ip": "70.79.233.9",
@@ -821,15 +813,15 @@
   "proto": "tcp",
   "cc": "CA",
   "mbps": 0.9,
-  "log": "wwxww"
+  "log": "wwxwwx"
  },
  "219.100.37.23:443": {
   "ip": "219.100.37.23",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wwxxw"
+  "mbps": 13.0,
+  "log": "wwxxww"
  },
  "182.220.175.209:1511": {
   "ip": "182.220.175.209",
@@ -837,7 +829,7 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 1.6,
-  "log": "wwxww"
+  "log": "wwxwwx"
  },
  "74.122.88.200:443": {
   "ip": "74.122.88.200",
@@ -845,7 +837,7 @@
   "proto": "tcp",
   "cc": "GD",
   "mbps": 0.4,
-  "log": "wwwxw"
+  "log": "wwwxwx"
  },
  "14.101.82.147:1234": {
   "ip": "14.101.82.147",
@@ -853,7 +845,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 14.1,
-  "log": "wxwxx"
+  "log": "wxwxxx"
  },
  "153.151.191.71:1510": {
   "ip": "153.151.191.71",
@@ -861,7 +853,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 14.2,
-  "log": "wxwxx"
+  "log": "wxwxxx"
  },
  "59.135.173.211:1571": {
   "ip": "59.135.173.211",
@@ -869,7 +861,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0,
-  "log": "wxxww"
+  "log": "wxxwwx"
  },
  "59.24.182.137:1950": {
   "ip": "59.24.182.137",
@@ -877,15 +869,15 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 19.6,
-  "log": "wwwxx"
+  "log": "wwwxxx"
  },
  "210.178.90.4:995": {
   "ip": "210.178.90.4",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 13.9,
-  "log": "wwwww"
+  "mbps": 13.0,
+  "log": "wwwwww"
  },
  "60.135.113.200:1891": {
   "ip": "60.135.113.200",
@@ -893,15 +885,15 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 7.4,
-  "log": "wxxxx"
+  "log": "wxxxxx"
  },
  "116.82.239.43:1291": {
   "ip": "116.82.239.43",
   "port": 1291,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wxwww"
+  "mbps": 9.0,
+  "log": "wxwwww"
  },
  "126.130.83.218:1660": {
   "ip": "126.130.83.218",
@@ -909,7 +901,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 6.8,
-  "log": "wxxxx"
+  "log": "wxxxxx"
  },
  "221.119.75.211:1359": {
   "ip": "221.119.75.211",
@@ -917,15 +909,15 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 19.7,
-  "log": "wwwxx"
+  "log": "wwwxxx"
  },
  "121.155.52.84:995": {
   "ip": "121.155.52.84",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.4,
-  "log": "wwwww"
+  "mbps": 16.0,
+  "log": "wwwwww"
  },
  "60.67.223.111:1248": {
   "ip": "60.67.223.111",
@@ -933,7 +925,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0,
-  "log": "wxwxw"
+  "log": "wxwxwx"
  },
  "221.44.205.161:1692": {
   "ip": "221.44.205.161",
@@ -941,7 +933,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 8.1,
-  "log": "wxxxx"
+  "log": "wxxxxx"
  },
  "61.73.25.106:995": {
   "ip": "61.73.25.106",
@@ -949,23 +941,23 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 16.9,
-  "log": "wwwxx"
+  "log": "wwwxxx"
  },
  "118.137.98.228:1407": {
   "ip": "118.137.98.228",
   "port": 1407,
   "proto": "tcp",
   "cc": "ID",
-  "mbps": 0.1,
-  "log": "wwwww"
+  "mbps": 15.7,
+  "log": "wwwwww"
  },
  "118.33.57.194:1998": {
   "ip": "118.33.57.194",
   "port": 1998,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 13.8,
-  "log": "wwwww"
+  "mbps": 4.7,
+  "log": "wwwwww"
  },
  "98.199.42.72:1884": {
   "ip": "98.199.42.72",
@@ -973,7 +965,7 @@
   "proto": "tcp",
   "cc": "US",
   "mbps": 0.7,
-  "log": "wxxxx"
+  "log": "wxxxxx"
  },
  "219.100.37.4:443": {
   "ip": "219.100.37.4",
@@ -981,31 +973,31 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0,
-  "log": "wwww"
+  "log": "wwwwx"
  },
  "219.100.37.88:443": {
   "ip": "219.100.37.88",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 6.5,
-  "log": "wwwx"
+  "mbps": 14.9,
+  "log": "wwwxw"
  },
  "219.100.37.11:443": {
   "ip": "219.100.37.11",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wwxw"
+  "mbps": 13.8,
+  "log": "wwxww"
  },
  "112.68.252.129:1205": {
   "ip": "112.68.252.129",
   "port": 1205,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wwww"
+  "mbps": 0.5,
+  "log": "wwwww"
  },
  "221.49.38.126:1440": {
   "ip": "221.49.38.126",
@@ -1013,7 +1005,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0,
-  "log": "wxwx"
+  "log": "wxwxx"
  },
  "111.96.156.52:1336": {
   "ip": "111.96.156.52",
@@ -1021,7 +1013,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 6.5,
-  "log": "wxxx"
+  "log": "wxxxx"
  },
  "210.113.75.95:995": {
   "ip": "210.113.75.95",
@@ -1029,15 +1021,15 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 3.5,
-  "log": "wwxx"
+  "log": "wwxxx"
  },
  "219.100.37.204:443": {
   "ip": "219.100.37.204",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wxwx"
+  "mbps": 3.9,
+  "log": "wxwxw"
  },
  "59.8.32.44:1353": {
   "ip": "59.8.32.44",
@@ -1045,39 +1037,39 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 1.4,
-  "log": "wwxx"
+  "log": "wwxxx"
  },
  "219.100.37.1:443": {
   "ip": "219.100.37.1",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wxwx"
+  "mbps": 9.0,
+  "log": "wxwxw"
  },
  "175.209.135.226:1456": {
   "ip": "175.209.135.226",
   "port": 1456,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 0.2,
-  "log": "wwxx"
+  "mbps": 17.2,
+  "log": "wwxxw"
  },
  "114.164.110.198:1674": {
   "ip": "114.164.110.198",
   "port": 1674,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 20.6,
-  "log": "wwww"
+  "mbps": 19.7,
+  "log": "wwwww"
  },
  "211.226.144.221:1828": {
   "ip": "211.226.144.221",
   "port": 1828,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 12.6,
-  "log": "wwww"
+  "mbps": 14.4,
+  "log": "wwwww"
  },
  "153.177.140.106:1486": {
   "ip": "153.177.140.106",
@@ -1085,39 +1077,39 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 8.1,
-  "log": "wwxx"
+  "log": "wwxxx"
  },
  "211.213.226.149:1598": {
   "ip": "211.213.226.149",
   "port": 1598,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 14.7,
-  "log": "wwwx"
+  "mbps": 1.3,
+  "log": "wwwxw"
  },
  "223.219.5.141:1623": {
   "ip": "223.219.5.141",
   "port": 1623,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wwww"
+  "mbps": 19.4,
+  "log": "wwwww"
  },
  "60.153.248.204:1400": {
   "ip": "60.153.248.204",
   "port": 1400,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 21.9,
-  "log": "wwww"
+  "mbps": 18.5,
+  "log": "wwwww"
  },
  "121.167.65.153:995": {
   "ip": "121.167.65.153",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 4.1,
-  "log": "wwww"
+  "mbps": 3.9,
+  "log": "wwwww"
  },
  "122.145.68.43:1414": {
   "ip": "122.145.68.43",
@@ -1125,23 +1117,23 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 17.3,
-  "log": "wwxx"
+  "log": "wwxxx"
  },
  "121.161.33.240:1386": {
   "ip": "121.161.33.240",
   "port": 1386,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 3.3,
-  "log": "wwww"
+  "mbps": 14.3,
+  "log": "wwwww"
  },
  "121.155.39.237:995": {
   "ip": "121.155.39.237",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 14.9,
-  "log": "wwwx"
+  "mbps": 16.1,
+  "log": "wwwxw"
  },
  "1.241.19.45:1266": {
   "ip": "1.241.19.45",
@@ -1149,15 +1141,15 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 11.2,
-  "log": "wwxx"
+  "log": "wwxxx"
  },
  "175.129.84.161:1647": {
   "ip": "175.129.84.161",
   "port": 1647,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 12.3,
-  "log": "wwww"
+  "mbps": 15.0,
+  "log": "wwwww"
  },
  "110.135.220.7:1961": {
   "ip": "110.135.220.7",
@@ -1165,7 +1157,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 3.3,
-  "log": "wwxx"
+  "log": "wwxxx"
  },
  "124.63.98.31:995": {
   "ip": "124.63.98.31",
@@ -1173,7 +1165,7 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 17.5,
-  "log": "wwxx"
+  "log": "wwxxx"
  },
  "68.225.241.214:1489": {
   "ip": "68.225.241.214",
@@ -1181,7 +1173,7 @@
   "proto": "tcp",
   "cc": "US",
   "mbps": 3.9,
-  "log": "wwxx"
+  "log": "wwxxx"
  },
  "124.211.137.10:1503": {
   "ip": "124.211.137.10",
@@ -1189,39 +1181,39 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0.5,
-  "log": "wwwx"
+  "log": "wwwxx"
  },
  "219.100.37.193:443": {
   "ip": "219.100.37.193",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wxw"
+  "mbps": 9.0,
+  "log": "wxww"
  },
  "219.100.37.25:443": {
   "ip": "219.100.37.25",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wxw"
+  "mbps": 3.1,
+  "log": "wxww"
  },
  "219.100.37.177:443": {
   "ip": "219.100.37.177",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wwx"
+  "mbps": 0.7,
+  "log": "wwxw"
  },
  "219.100.37.212:443": {
   "ip": "219.100.37.212",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wwx"
+  "mbps": 0.6,
+  "log": "wwxw"
  },
  "219.100.37.27:443": {
   "ip": "219.100.37.27",
@@ -1229,7 +1221,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0,
-  "log": "wwx"
+  "log": "wwxx"
  },
  "153.232.236.192:1730": {
   "ip": "153.232.236.192",
@@ -1237,7 +1229,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 1.7,
-  "log": "wxx"
+  "log": "wxxx"
  },
  "61.80.125.172:995": {
   "ip": "61.80.125.172",
@@ -1245,7 +1237,7 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 7.2,
-  "log": "wxx"
+  "log": "wxxx"
  },
  "106.168.151.103:1224": {
   "ip": "106.168.151.103",
@@ -1253,7 +1245,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 7.2,
-  "log": "wwx"
+  "log": "wwxx"
  },
  "124.51.253.126:1419": {
   "ip": "124.51.253.126",
@@ -1261,31 +1253,31 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 18.2,
-  "log": "wxw"
+  "log": "wxwx"
  },
  "121.149.141.149:1292": {
   "ip": "121.149.141.149",
   "port": 1292,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 15.5,
-  "log": "www"
+  "mbps": 15.3,
+  "log": "wwww"
  },
  "180.65.115.39:995": {
   "ip": "180.65.115.39",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 8.2,
-  "log": "www"
+  "mbps": 14.2,
+  "log": "wwww"
  },
  "125.139.176.169:995": {
   "ip": "125.139.176.169",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 15.7,
-  "log": "www"
+  "mbps": 14.5,
+  "log": "wwww"
  },
  "124.209.226.195:1293": {
   "ip": "124.209.226.195",
@@ -1293,47 +1285,47 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0.0,
-  "log": "wxx"
+  "log": "wxxx"
  },
  "222.109.32.160:995": {
   "ip": "222.109.32.160",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 11.8,
-  "log": "wwx"
+  "mbps": 13.9,
+  "log": "wwxw"
  },
  "219.100.37.208:443": {
   "ip": "219.100.37.208",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wxw"
+  "mbps": 1.2,
+  "log": "wxww"
  },
  "39.3.141.120:1555": {
   "ip": "39.3.141.120",
   "port": 1555,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "www"
+  "mbps": 0.7,
+  "log": "wwww"
  },
  "222.114.112.189:1635": {
   "ip": "222.114.112.189",
   "port": 1635,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.9,
-  "log": "www"
+  "mbps": 15.7,
+  "log": "wwww"
  },
  "183.98.22.140:1810": {
   "ip": "183.98.22.140",
   "port": 1810,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.4,
-  "log": "www"
+  "mbps": 16.5,
+  "log": "wwww"
  },
  "211.197.219.253:995": {
   "ip": "211.197.219.253",
@@ -1341,7 +1333,7 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 0.6,
-  "log": "wxx"
+  "log": "wxxx"
  },
  "27.83.97.31:1867": {
   "ip": "27.83.97.31",
@@ -1349,7 +1341,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 16.2,
-  "log": "wxx"
+  "log": "wxxx"
  },
  "218.154.111.237:995": {
   "ip": "218.154.111.237",
@@ -1357,15 +1349,15 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 2.9,
-  "log": "wxx"
+  "log": "wxxx"
  },
  "126.84.26.71:1871": {
   "ip": "126.84.26.71",
   "port": 1871,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 20.7,
-  "log": "www"
+  "mbps": 17.7,
+  "log": "wwww"
  },
  "211.106.241.107:1667": {
   "ip": "211.106.241.107",
@@ -1373,15 +1365,15 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 1.6,
-  "log": "wxx"
+  "log": "wxxx"
  },
  "106.156.229.156:1386": {
   "ip": "106.156.229.156",
   "port": 1386,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "www"
+  "mbps": 12.8,
+  "log": "wwww"
  },
  "60.73.52.173:1770": {
   "ip": "60.73.52.173",
@@ -1389,7 +1381,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 16.8,
-  "log": "wxx"
+  "log": "wxxx"
  },
  "133.123.105.224:1947": {
   "ip": "133.123.105.224",
@@ -1397,15 +1389,15 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 11.3,
-  "log": "wxx"
+  "log": "wxxx"
  },
  "180.196.239.109:1917": {
   "ip": "180.196.239.109",
   "port": 1917,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 19.0,
-  "log": "www"
+  "mbps": 15.7,
+  "log": "wwww"
  },
  "121.154.66.138:1482": {
   "ip": "121.154.66.138",
@@ -1413,7 +1405,7 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 12.7,
-  "log": "wxx"
+  "log": "wxxx"
  },
  "121.185.174.101:1472": {
   "ip": "121.185.174.101",
@@ -1421,7 +1413,7 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 0.2,
-  "log": "www"
+  "log": "wwwx"
  },
  "60.95.160.89:1764": {
   "ip": "60.95.160.89",
@@ -1429,7 +1421,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 16.2,
-  "log": "wxx"
+  "log": "wxxx"
  },
  "113.156.134.59:1696": {
   "ip": "113.156.134.59",
@@ -1437,23 +1429,23 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 16.4,
-  "log": "wxx"
+  "log": "wxxx"
  },
  "121.149.192.55:1214": {
   "ip": "121.149.192.55",
   "port": 1214,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 14.0,
-  "log": "www"
+  "mbps": 13.3,
+  "log": "wwww"
  },
  "118.42.11.232:995": {
   "ip": "118.42.11.232",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.8,
-  "log": "www"
+  "mbps": 16.2,
+  "log": "wwww"
  },
  "14.138.226.238:995": {
   "ip": "14.138.226.238",
@@ -1461,7 +1453,7 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 8.7,
-  "log": "wxx"
+  "log": "wxxx"
  },
  "183.97.229.67:1357": {
   "ip": "183.97.229.67",
@@ -1469,7 +1461,7 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 12.8,
-  "log": "wwx"
+  "log": "wwxx"
  },
  "211.104.41.193:1736": {
   "ip": "211.104.41.193",
@@ -1477,7 +1469,7 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 15.6,
-  "log": "wxx"
+  "log": "wxxx"
  },
  "221.143.128.247:1221": {
   "ip": "221.143.128.247",
@@ -1485,7 +1477,7 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 19.2,
-  "log": "wxx"
+  "log": "wxxx"
  },
  "211.184.113.133:1777": {
   "ip": "211.184.113.133",
@@ -1493,39 +1485,39 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 16.3,
-  "log": "wxx"
+  "log": "wxxx"
  },
  "115.91.116.132:1259": {
   "ip": "115.91.116.132",
   "port": 1259,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 15.8,
-  "log": "www"
+  "mbps": 12.4,
+  "log": "wwww"
  },
  "211.184.14.173:1588": {
   "ip": "211.184.14.173",
   "port": 1588,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 15.4,
-  "log": "wwx"
+  "mbps": 17.5,
+  "log": "wwxw"
  },
  "125.14.190.200:995": {
   "ip": "125.14.190.200",
   "port": 995,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 1.2,
-  "log": "www"
+  "mbps": 0.8,
+  "log": "wwww"
  },
  "219.100.37.13:443": {
   "ip": "219.100.37.13",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "ww"
+  "mbps": 2.8,
+  "log": "www"
  },
  "219.100.37.93:443": {
   "ip": "219.100.37.93",
@@ -1533,7 +1525,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0,
-  "log": "wx"
+  "log": "wxx"
  },
  "219.100.37.63:443": {
   "ip": "219.100.37.63",
@@ -1541,7 +1533,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 14.8,
-  "log": "ww"
+  "log": "wwx"
  },
  "219.100.37.187:443": {
   "ip": "219.100.37.187",
@@ -1549,7 +1541,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0,
-  "log": "wx"
+  "log": "wxx"
  },
  "219.100.37.120:443": {
   "ip": "219.100.37.120",
@@ -1557,31 +1549,31 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0,
-  "log": "wx"
+  "log": "wxx"
  },
  "114.181.167.143:995": {
   "ip": "114.181.167.143",
   "port": 995,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "wx"
+  "mbps": 0.2,
+  "log": "wxw"
  },
  "118.154.231.254:1893": {
   "ip": "118.154.231.254",
   "port": 1893,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 15.9,
-  "log": "ww"
+  "mbps": 17.6,
+  "log": "www"
  },
  "126.84.231.206:1248": {
   "ip": "126.84.231.206",
   "port": 1248,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 1.2,
-  "log": "ww"
+  "mbps": 1.4,
+  "log": "www"
  },
  "58.95.141.223:1486": {
   "ip": "58.95.141.223",
@@ -1589,71 +1581,71 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0,
-  "log": "ww"
+  "log": "wwx"
  },
  "14.39.164.134:995": {
   "ip": "14.39.164.134",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 13.0,
-  "log": "ww"
+  "mbps": 12.1,
+  "log": "www"
  },
  "222.116.131.2:995": {
   "ip": "222.116.131.2",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 3.1,
-  "log": "ww"
+  "mbps": 13.9,
+  "log": "www"
  },
  "180.53.69.80:1729": {
   "ip": "180.53.69.80",
   "port": 1729,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0.9,
-  "log": "ww"
+  "mbps": 1.0,
+  "log": "www"
  },
  "183.80.218.11:1634": {
   "ip": "183.80.218.11",
   "port": 1634,
   "proto": "tcp",
   "cc": "VN",
-  "mbps": 0,
-  "log": "ww"
+  "mbps": 7.6,
+  "log": "www"
  },
  "183.80.218.11:1329": {
   "ip": "183.80.218.11",
   "port": 1329,
   "proto": "tcp",
   "cc": "VN",
-  "mbps": 0,
-  "log": "ww"
+  "mbps": 0.0,
+  "log": "www"
  },
  "183.80.218.11:1548": {
   "ip": "183.80.218.11",
   "port": 1548,
   "proto": "tcp",
   "cc": "VN",
-  "mbps": 0,
-  "log": "ww"
+  "mbps": 4.3,
+  "log": "www"
  },
  "183.80.218.11:1356": {
   "ip": "183.80.218.11",
   "port": 1356,
   "proto": "tcp",
   "cc": "VN",
-  "mbps": 0,
-  "log": "ww"
+  "mbps": 1.9,
+  "log": "www"
  },
  "111.89.121.155:1774": {
   "ip": "111.89.121.155",
   "port": 1774,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 19.5,
-  "log": "ww"
+  "mbps": 19.3,
+  "log": "www"
  },
  "154.23.114.240:995": {
   "ip": "154.23.114.240",
@@ -1661,7 +1653,7 @@
   "proto": "tcp",
   "cc": "VE",
   "mbps": 25.1,
-  "log": "ww"
+  "log": "wwx"
  },
  "221.144.193.218:1884": {
   "ip": "221.144.193.218",
@@ -1669,143 +1661,143 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 15.6,
-  "log": "wx"
+  "log": "wxx"
  },
  "49.173.24.52:1937": {
   "ip": "49.173.24.52",
   "port": 1937,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 19.4,
-  "log": "ww"
+  "mbps": 16.2,
+  "log": "www"
  },
  "180.183.182.179:1736": {
   "ip": "180.183.182.179",
   "port": 1736,
   "proto": "tcp",
   "cc": "TH",
-  "mbps": 11.0,
-  "log": "ww"
+  "mbps": 11.3,
+  "log": "www"
  },
  "211.105.59.154:1245": {
   "ip": "211.105.59.154",
   "port": 1245,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 2.0,
-  "log": "ww"
+  "mbps": 16.6,
+  "log": "www"
  },
  "112.149.154.145:1518": {
   "ip": "112.149.154.145",
   "port": 1518,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 0.6,
-  "log": "ww"
+  "mbps": 1.5,
+  "log": "www"
  },
  "126.100.67.22:1611": {
   "ip": "126.100.67.22",
   "port": 1611,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0.6,
-  "log": "wx"
+  "mbps": 0.0,
+  "log": "wxw"
  },
  "220.82.32.154:995": {
   "ip": "220.82.32.154",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.3,
-  "log": "ww"
+  "mbps": 15.1,
+  "log": "www"
  },
  "121.181.175.215:995": {
   "ip": "121.181.175.215",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.6,
-  "log": "ww"
+  "mbps": 19.9,
+  "log": "www"
  },
  "60.236.15.105:1276": {
   "ip": "60.236.15.105",
   "port": 1276,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 1.4,
-  "log": "ww"
+  "mbps": 0.9,
+  "log": "www"
  },
  "121.162.159.115:1724": {
   "ip": "121.162.159.115",
   "port": 1724,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 16.8,
-  "log": "ww"
+  "mbps": 0.0,
+  "log": "www"
  },
  "60.109.54.100:1296": {
   "ip": "60.109.54.100",
   "port": 1296,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 19.1,
-  "log": "ww"
+  "mbps": 3.8,
+  "log": "www"
  },
  "59.168.176.131:1876": {
   "ip": "59.168.176.131",
   "port": 1876,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 3.0,
-  "log": "ww"
+  "mbps": 3.1,
+  "log": "www"
  },
  "210.239.229.12:1854": {
   "ip": "210.239.229.12",
   "port": 1854,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "ww"
+  "mbps": 11.9,
+  "log": "www"
  },
  "121.157.176.236:995": {
   "ip": "121.157.176.236",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 8.6,
-  "log": "ww"
+  "mbps": 14.6,
+  "log": "www"
  },
  "125.14.182.207:1956": {
   "ip": "125.14.182.207",
   "port": 1956,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 1.0,
-  "log": "ww"
+  "mbps": 3.2,
+  "log": "www"
  },
  "211.223.123.159:1546": {
   "ip": "211.223.123.159",
   "port": 1546,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.5,
-  "log": "ww"
+  "mbps": 16.7,
+  "log": "www"
  },
  "221.158.28.25:995": {
   "ip": "221.158.28.25",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.2,
-  "log": "ww"
+  "mbps": 12.7,
+  "log": "www"
  },
  "211.219.73.150:1471": {
   "ip": "211.219.73.150",
   "port": 1471,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 15.5,
-  "log": "ww"
+  "mbps": 10.0,
+  "log": "www"
  },
  "218.235.107.230:1884": {
   "ip": "218.235.107.230",
@@ -1813,63 +1805,63 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 14.6,
-  "log": "wx"
+  "log": "wxx"
  },
  "125.241.49.18:995": {
   "ip": "125.241.49.18",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 16.3,
-  "log": "ww"
+  "mbps": 13.9,
+  "log": "www"
  },
  "219.100.37.197:443": {
   "ip": "219.100.37.197",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "w"
+  "mbps": 1.2,
+  "log": "ww"
  },
  "219.100.37.51:443": {
   "ip": "219.100.37.51",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 19.8,
-  "log": "w"
+  "mbps": 13.1,
+  "log": "ww"
  },
  "219.100.37.123:443": {
   "ip": "219.100.37.123",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "w"
+  "mbps": 11.3,
+  "log": "ww"
  },
  "219.100.37.206:443": {
   "ip": "219.100.37.206",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "w"
+  "mbps": 0.6,
+  "log": "ww"
  },
  "219.100.37.162:443": {
   "ip": "219.100.37.162",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "w"
+  "mbps": 0.5,
+  "log": "ww"
  },
  "219.100.37.117:443": {
   "ip": "219.100.37.117",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "w"
+  "mbps": 4.3,
+  "log": "ww"
  },
  "119.195.5.247:995": {
   "ip": "119.195.5.247",
@@ -1877,39 +1869,39 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 18.1,
-  "log": "w"
+  "log": "wx"
  },
  "223.133.135.144:1378": {
   "ip": "223.133.135.144",
   "port": 1378,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "w"
+  "mbps": 13.1,
+  "log": "ww"
  },
  "222.109.56.124:995": {
   "ip": "222.109.56.124",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 13.4,
-  "log": "w"
+  "mbps": 12.3,
+  "log": "ww"
  },
  "211.44.188.45:1917": {
   "ip": "211.44.188.45",
   "port": 1917,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.8,
-  "log": "w"
+  "mbps": 17.3,
+  "log": "ww"
  },
  "183.108.165.50:995": {
   "ip": "183.108.165.50",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.6,
-  "log": "w"
+  "mbps": 16.6,
+  "log": "ww"
  },
  "39.110.20.185:1544": {
   "ip": "39.110.20.185",
@@ -1917,87 +1909,87 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 1.5,
-  "log": "w"
+  "log": "wx"
  },
  "121.185.107.63:995": {
   "ip": "121.185.107.63",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 3.4,
-  "log": "w"
+  "mbps": 5.4,
+  "log": "ww"
  },
  "220.83.244.91:995": {
   "ip": "220.83.244.91",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 2.5,
-  "log": "w"
+  "mbps": 13.3,
+  "log": "ww"
  },
  "14.42.117.133:995": {
   "ip": "14.42.117.133",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 17.8,
-  "log": "w"
+  "mbps": 16.0,
+  "log": "ww"
  },
  "180.71.127.177:995": {
   "ip": "180.71.127.177",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 16.1,
-  "log": "w"
+  "mbps": 14.9,
+  "log": "ww"
  },
  "219.100.37.82:443": {
   "ip": "219.100.37.82",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "w"
+  "mbps": 10.0,
+  "log": "ww"
  },
  "175.210.59.102:1929": {
   "ip": "175.210.59.102",
   "port": 1929,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.6,
-  "log": "w"
+  "mbps": 16.8,
+  "log": "ww"
  },
  "219.100.37.185:443": {
   "ip": "219.100.37.185",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "w"
+  "mbps": 8.4,
+  "log": "ww"
  },
  "219.100.37.189:443": {
   "ip": "219.100.37.189",
   "port": 443,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "w"
+  "mbps": 9.2,
+  "log": "ww"
  },
  "126.79.205.95:1699": {
   "ip": "126.79.205.95",
   "port": 1699,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 22.0,
-  "log": "w"
+  "mbps": 12.5,
+  "log": "ww"
  },
  "211.39.74.124:1964": {
   "ip": "211.39.74.124",
   "port": 1964,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.4,
-  "log": "w"
+  "mbps": 14.9,
+  "log": "ww"
  },
  "213.109.64.130:1194": {
   "ip": "213.109.64.130",
@@ -2005,39 +1997,39 @@
   "proto": "tcp",
   "cc": "KG",
   "mbps": 0.8,
-  "log": "w"
+  "log": "wx"
  },
  "211.251.196.23:995": {
   "ip": "211.251.196.23",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 0,
-  "log": "w"
+  "mbps": 9.3,
+  "log": "ww"
  },
  "59.187.216.77:995": {
   "ip": "59.187.216.77",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 0,
-  "log": "w"
+  "mbps": 16.7,
+  "log": "ww"
  },
  "116.38.204.174:995": {
   "ip": "116.38.204.174",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 20.7,
-  "log": "w"
+  "mbps": 11.6,
+  "log": "ww"
  },
  "60.91.40.164:1374": {
   "ip": "60.91.40.164",
   "port": 1374,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 15.2,
-  "log": "w"
+  "mbps": 4.9,
+  "log": "ww"
  },
  "118.68.164.154:1443": {
   "ip": "118.68.164.154",
@@ -2045,31 +2037,31 @@
   "proto": "tcp",
   "cc": "VN",
   "mbps": 0,
-  "log": "w"
+  "log": "wx"
  },
  "211.248.189.235:995": {
   "ip": "211.248.189.235",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 19.5,
-  "log": "w"
+  "mbps": 16.1,
+  "log": "ww"
  },
  "60.107.237.3:1288": {
   "ip": "60.107.237.3",
   "port": 1288,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 16.9,
-  "log": "w"
+  "mbps": 16.8,
+  "log": "ww"
  },
  "211.38.250.50:1826": {
   "ip": "211.38.250.50",
   "port": 1826,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 16.6,
-  "log": "w"
+  "mbps": 13.2,
+  "log": "ww"
  },
  "49.1.19.236:1341": {
   "ip": "49.1.19.236",
@@ -2077,7 +2069,7 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 0.1,
-  "log": "w"
+  "log": "ww"
  },
  "126.59.54.163:1516": {
   "ip": "126.59.54.163",
@@ -2085,87 +2077,87 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 14.5,
-  "log": "w"
+  "log": "wx"
  },
  "121.105.191.254:1479": {
   "ip": "121.105.191.254",
   "port": 1479,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 14.6,
-  "log": "w"
+  "mbps": 14.4,
+  "log": "ww"
  },
  "222.118.16.70:1915": {
   "ip": "222.118.16.70",
   "port": 1915,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 17.3,
-  "log": "w"
+  "mbps": 15.2,
+  "log": "ww"
  },
  "175.200.85.250:995": {
   "ip": "175.200.85.250",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.8,
-  "log": "w"
+  "mbps": 14.2,
+  "log": "ww"
  },
  "220.72.133.39:995": {
   "ip": "220.72.133.39",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.7,
-  "log": "w"
+  "mbps": 15.5,
+  "log": "ww"
  },
  "125.130.211.142:995": {
   "ip": "125.130.211.142",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 3.9,
-  "log": "w"
+  "mbps": 6.9,
+  "log": "ww"
  },
  "219.104.162.40:22210": {
   "ip": "219.104.162.40",
   "port": 22210,
   "proto": "udp",
   "cc": "JP",
-  "mbps": 25.7,
-  "log": "w"
+  "mbps": 23.1,
+  "log": "ww"
  },
  "211.44.188.45:1920": {
   "ip": "211.44.188.45",
   "port": 1920,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.9,
-  "log": "w"
+  "mbps": 17.0,
+  "log": "ww"
  },
  "14.41.102.240:995": {
   "ip": "14.41.102.240",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.2,
-  "log": "w"
+  "mbps": 15.4,
+  "log": "ww"
  },
  "221.145.42.120:995": {
   "ip": "221.145.42.120",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.0,
-  "log": "w"
+  "mbps": 15.9,
+  "log": "ww"
  },
  "182.210.241.79:995": {
   "ip": "182.210.241.79",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.4,
-  "log": "w"
+  "mbps": 15.9,
+  "log": "ww"
  },
  "112.187.178.49:1651": {
   "ip": "112.187.178.49",
@@ -2173,7 +2165,7 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 6.8,
-  "log": "w"
+  "log": "wx"
  },
  "218.216.222.15:1255": {
   "ip": "218.216.222.15",
@@ -2181,39 +2173,39 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 1.5,
-  "log": "w"
+  "log": "wx"
  },
  "180.4.89.81:1744": {
   "ip": "180.4.89.81",
   "port": 1744,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0.6,
-  "log": "w"
+  "mbps": 0.1,
+  "log": "ww"
  },
  "124.209.182.165:1628": {
   "ip": "124.209.182.165",
   "port": 1628,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "w"
+  "mbps": 1.2,
+  "log": "ww"
  },
  "106.168.67.207:1903": {
   "ip": "106.168.67.207",
   "port": 1903,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "w"
+  "mbps": 13.5,
+  "log": "ww"
  },
  "115.75.13.5:1296": {
   "ip": "115.75.13.5",
   "port": 1296,
   "proto": "tcp",
   "cc": "VN",
-  "mbps": 0,
-  "log": "w"
+  "mbps": 1.5,
+  "log": "ww"
  },
  "220.92.176.236:995": {
   "ip": "220.92.176.236",
@@ -2221,79 +2213,79 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 12.5,
-  "log": "w"
+  "log": "wx"
  },
  "220.120.195.200:1903": {
   "ip": "220.120.195.200",
   "port": 1903,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 2.7,
-  "log": "w"
+  "mbps": 10.7,
+  "log": "ww"
  },
  "222.102.95.219:995": {
   "ip": "222.102.95.219",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.6,
-  "log": "w"
+  "mbps": 17.1,
+  "log": "ww"
  },
  "211.194.30.183:1474": {
   "ip": "211.194.30.183",
   "port": 1474,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 19.4,
-  "log": "w"
+  "mbps": 4.7,
+  "log": "ww"
  },
  "113.154.223.222:1498": {
   "ip": "113.154.223.222",
   "port": 1498,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 11.0,
-  "log": "w"
+  "mbps": 14.6,
+  "log": "ww"
  },
  "112.160.2.37:1570": {
   "ip": "112.160.2.37",
   "port": 1570,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.9,
-  "log": "w"
+  "mbps": 17.9,
+  "log": "ww"
  },
  "218.228.233.73:1452": {
   "ip": "218.228.233.73",
   "port": 1452,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 23.0,
-  "log": "w"
+  "mbps": 19.0,
+  "log": "ww"
  },
  "183.176.251.121:1448": {
   "ip": "183.176.251.121",
   "port": 1448,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 14.7,
-  "log": "w"
+  "mbps": 13.0,
+  "log": "ww"
  },
  "220.117.93.56:1947": {
   "ip": "220.117.93.56",
   "port": 1947,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 9.8,
-  "log": "w"
+  "mbps": 10.9,
+  "log": "ww"
  },
  "14.40.19.177:995": {
   "ip": "14.40.19.177",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 19.8,
-  "log": "w"
+  "mbps": 16.8,
+  "log": "ww"
  },
  "210.90.135.221:1945": {
   "ip": "210.90.135.221",
@@ -2301,15 +2293,15 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 15.2,
-  "log": "w"
+  "log": "wx"
  },
  "14.50.44.5:1500": {
   "ip": "14.50.44.5",
   "port": 1500,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 17.5,
-  "log": "w"
+  "mbps": 14.1,
+  "log": "ww"
  },
  "60.108.251.162:1259": {
   "ip": "60.108.251.162",
@@ -2317,7 +2309,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0,
-  "log": "w"
+  "log": "wx"
  },
  "153.194.230.218:1781": {
   "ip": "153.194.230.218",
@@ -2325,7 +2317,7 @@
   "proto": "tcp",
   "cc": "JP",
   "mbps": 0.2,
-  "log": "w"
+  "log": "wx"
  },
  "14.38.77.62:995": {
   "ip": "14.38.77.62",
@@ -2333,7 +2325,7 @@
   "proto": "tcp",
   "cc": "KR",
   "mbps": 20.1,
-  "log": "w"
+  "log": "wx"
  },
  "171.5.189.149:1479": {
   "ip": "171.5.189.149",
@@ -2341,47 +2333,47 @@
   "proto": "tcp",
   "cc": "TH",
   "mbps": 0,
-  "log": "w"
+  "log": "wx"
  },
  "1.226.134.16:995": {
   "ip": "1.226.134.16",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 9.4,
-  "log": "w"
+  "mbps": 15.4,
+  "log": "ww"
  },
  "121.144.206.55:1921": {
   "ip": "121.144.206.55",
   "port": 1921,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 11.6,
-  "log": "w"
+  "mbps": 13.6,
+  "log": "ww"
  },
  "149.54.201.110:1490": {
   "ip": "149.54.201.110",
   "port": 1490,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "w"
+  "mbps": 6.7,
+  "log": "ww"
  },
  "183.107.0.122:1277": {
   "ip": "183.107.0.122",
   "port": 1277,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 4.5,
-  "log": "w"
+  "mbps": 0.3,
+  "log": "ww"
  },
  "114.163.141.21:2432": {
   "ip": "114.163.141.21",
   "port": 2432,
   "proto": "udp",
   "cc": "JP",
-  "mbps": 30.4,
-  "log": "w"
+  "mbps": 25.9,
+  "log": "ww"
  },
  "199.246.125.232:57680": {
   "ip": "199.246.125.232",
@@ -2389,15 +2381,15 @@
   "proto": "udp",
   "cc": "KG",
   "mbps": 0.0,
-  "log": "w"
+  "log": "ww"
  },
  "60.91.128.15:1294": {
   "ip": "60.91.128.15",
   "port": 1294,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 19.7,
-  "log": "w"
+  "mbps": 17.8,
+  "log": "ww"
  },
  "37.15.147.52:1253": {
   "ip": "37.15.147.52",
@@ -2405,102 +2397,622 @@
   "proto": "tcp",
   "cc": "ES",
   "mbps": 1.7,
-  "log": "w"
+  "log": "wx"
  },
  "126.4.1.122:1327": {
   "ip": "126.4.1.122",
   "port": 1327,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 14.1,
-  "log": "w"
+  "mbps": 4.4,
+  "log": "ww"
  },
  "1.222.152.229:1676": {
   "ip": "1.222.152.229",
   "port": 1676,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 14.9,
-  "log": "w"
+  "mbps": 13.9,
+  "log": "ww"
  },
  "121.110.237.139:1626": {
   "ip": "121.110.237.139",
   "port": 1626,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 19.5,
-  "log": "w"
+  "mbps": 16.2,
+  "log": "ww"
  },
  "59.13.116.33:995": {
   "ip": "59.13.116.33",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 19.8,
-  "log": "w"
+  "mbps": 16.3,
+  "log": "ww"
  },
  "27.91.144.28:1221": {
   "ip": "27.91.144.28",
   "port": 1221,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "w"
+  "mbps": 2.4,
+  "log": "ww"
  },
  "210.113.199.105:995": {
   "ip": "210.113.199.105",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 19.5,
-  "log": "w"
+  "mbps": 15.8,
+  "log": "ww"
  },
  "112.169.216.245:1300": {
   "ip": "112.169.216.245",
   "port": 1300,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.5,
-  "log": "w"
+  "mbps": 17.2,
+  "log": "ww"
  },
  "220.85.148.172:995": {
   "ip": "220.85.148.172",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.7,
-  "log": "w"
+  "mbps": 16.2,
+  "log": "ww"
  },
  "218.156.76.212:995": {
   "ip": "218.156.76.212",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 18.8,
-  "log": "w"
+  "mbps": 16.1,
+  "log": "ww"
  },
  "125.138.0.15:995": {
   "ip": "125.138.0.15",
   "port": 995,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 17.8,
-  "log": "w"
+  "mbps": 15.2,
+  "log": "ww"
  },
  "36.2.152.214:1868": {
   "ip": "36.2.152.214",
   "port": 1868,
   "proto": "tcp",
   "cc": "JP",
-  "mbps": 0,
-  "log": "w"
+  "mbps": 16.1,
+  "log": "ww"
  },
  "115.22.223.14:1762": {
   "ip": "115.22.223.14",
   "port": 1762,
   "proto": "tcp",
   "cc": "KR",
-  "mbps": 19.1,
+  "mbps": 16.0,
+  "log": "ww"
+ },
+ "219.100.37.16:443": {
+  "ip": "219.100.37.16",
+  "port": 443,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 9.9,
+  "log": "w"
+ },
+ "36.14.180.163:1679": {
+  "ip": "36.14.180.163",
+  "port": 1679,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 10.2,
+  "log": "w"
+ },
+ "59.135.146.174:1598": {
+  "ip": "59.135.146.174",
+  "port": 1598,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 13.1,
+  "log": "w"
+ },
+ "203.76.85.171:1475": {
+  "ip": "203.76.85.171",
+  "port": 1475,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 0.7,
+  "log": "w"
+ },
+ "119.83.19.157:1770": {
+  "ip": "119.83.19.157",
+  "port": 1770,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 1.2,
+  "log": "w"
+ },
+ "126.79.74.58:1938": {
+  "ip": "126.79.74.58",
+  "port": 1938,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 14.2,
+  "log": "w"
+ },
+ "59.7.79.215:995": {
+  "ip": "59.7.79.215",
+  "port": 995,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 16.1,
+  "log": "w"
+ },
+ "124.49.65.37:995": {
+  "ip": "124.49.65.37",
+  "port": 995,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 16.1,
+  "log": "w"
+ },
+ "211.195.255.166:995": {
+  "ip": "211.195.255.166",
+  "port": 995,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 1.1,
+  "log": "w"
+ },
+ "1.224.195.110:1568": {
+  "ip": "1.224.195.110",
+  "port": 1568,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 16.9,
+  "log": "w"
+ },
+ "210.255.254.56:1380": {
+  "ip": "210.255.254.56",
+  "port": 1380,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 1.9,
+  "log": "w"
+ },
+ "153.135.6.164:1512": {
+  "ip": "153.135.6.164",
+  "port": 1512,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 0.7,
+  "log": "w"
+ },
+ "126.62.77.28:1522": {
+  "ip": "126.62.77.28",
+  "port": 1522,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 2.4,
+  "log": "w"
+ },
+ "125.129.66.184:1205": {
+  "ip": "125.129.66.184",
+  "port": 1205,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 13.5,
+  "log": "w"
+ },
+ "210.105.176.238:1709": {
+  "ip": "210.105.176.238",
+  "port": 1709,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 17.2,
+  "log": "w"
+ },
+ "27.130.72.70:1416": {
+  "ip": "27.130.72.70",
+  "port": 1416,
+  "proto": "udp",
+  "cc": "TH",
+  "mbps": 14.8,
+  "log": "w"
+ },
+ "113.190.254.210:1561": {
+  "ip": "113.190.254.210",
+  "port": 1561,
+  "proto": "tcp",
+  "cc": "VN",
+  "mbps": 1.4,
+  "log": "w"
+ },
+ "130.62.151.255:12255": {
+  "ip": "130.62.151.255",
+  "port": 12255,
+  "proto": "udp",
+  "cc": "JP",
+  "mbps": 24.7,
+  "log": "w"
+ },
+ "175.192.186.64:1752": {
+  "ip": "175.192.186.64",
+  "port": 1752,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 14.8,
+  "log": "w"
+ },
+ "110.14.206.27:1530": {
+  "ip": "110.14.206.27",
+  "port": 1530,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 10.5,
+  "log": "w"
+ },
+ "121.154.37.176:995": {
+  "ip": "121.154.37.176",
+  "port": 995,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 2.3,
+  "log": "w"
+ },
+ "120.138.169.198:1707": {
+  "ip": "120.138.169.198",
+  "port": 1707,
+  "proto": "udp",
+  "cc": "JP",
+  "mbps": 26.1,
+  "log": "w"
+ },
+ "217.178.19.93:3505": {
+  "ip": "217.178.19.93",
+  "port": 3505,
+  "proto": "udp",
+  "cc": "JP",
+  "mbps": 27.4,
+  "log": "w"
+ },
+ "14.45.12.241:995": {
+  "ip": "14.45.12.241",
+  "port": 995,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 8.9,
+  "log": "w"
+ },
+ "113.145.237.167:1870": {
+  "ip": "113.145.237.167",
+  "port": 1870,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 11.7,
+  "log": "w"
+ },
+ "39.112.178.251:1464": {
+  "ip": "39.112.178.251",
+  "port": 1464,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 14.1,
+  "log": "w"
+ },
+ "184.82.218.122:1631": {
+  "ip": "184.82.218.122",
+  "port": 1631,
+  "proto": "tcp",
+  "cc": "TH",
+  "mbps": 12.7,
+  "log": "w"
+ },
+ "180.198.162.250:1364": {
+  "ip": "180.198.162.250",
+  "port": 1364,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 8.4,
+  "log": "w"
+ },
+ "42.113.8.87:1482": {
+  "ip": "42.113.8.87",
+  "port": 1482,
+  "proto": "tcp",
+  "cc": "VN",
+  "mbps": 0.1,
+  "log": "w"
+ },
+ "175.122.73.80:1298": {
+  "ip": "175.122.73.80",
+  "port": 1298,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 12.6,
+  "log": "w"
+ },
+ "203.251.182.70:995": {
+  "ip": "203.251.182.70",
+  "port": 995,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 16.7,
+  "log": "w"
+ },
+ "126.208.100.178:1256": {
+  "ip": "126.208.100.178",
+  "port": 1256,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 14.0,
+  "log": "w"
+ },
+ "125.132.34.207:1763": {
+  "ip": "125.132.34.207",
+  "port": 1763,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 11.6,
+  "log": "w"
+ },
+ "1.241.129.177:1950": {
+  "ip": "1.241.129.177",
+  "port": 1950,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 13.8,
+  "log": "w"
+ },
+ "58.122.38.225:1369": {
+  "ip": "58.122.38.225",
+  "port": 1369,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 13.0,
+  "log": "w"
+ },
+ "114.182.32.198:1545": {
+  "ip": "114.182.32.198",
+  "port": 1545,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 17.5,
+  "log": "w"
+ },
+ "116.67.212.245:1254": {
+  "ip": "116.67.212.245",
+  "port": 1254,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 15.3,
+  "log": "w"
+ },
+ "211.253.91.236:1465": {
+  "ip": "211.253.91.236",
+  "port": 1465,
+  "proto": "udp",
+  "cc": "KR",
+  "mbps": 23.2,
+  "log": "w"
+ },
+ "183.86.87.204:1462": {
+  "ip": "183.86.87.204",
+  "port": 1462,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 7.4,
+  "log": "w"
+ },
+ "211.114.179.22:995": {
+  "ip": "211.114.179.22",
+  "port": 995,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 16.6,
+  "log": "w"
+ },
+ "60.106.152.53:1346": {
+  "ip": "60.106.152.53",
+  "port": 1346,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 18.0,
+  "log": "w"
+ },
+ "121.151.70.95:995": {
+  "ip": "121.151.70.95",
+  "port": 995,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 5.0,
+  "log": "w"
+ },
+ "121.148.48.93:1652": {
+  "ip": "121.148.48.93",
+  "port": 1652,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 23.0,
+  "log": "w"
+ },
+ "118.104.103.185:1895": {
+  "ip": "118.104.103.185",
+  "port": 1895,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 13.8,
+  "log": "w"
+ },
+ "112.184.50.195:1267": {
+  "ip": "112.184.50.195",
+  "port": 1267,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 5.7,
+  "log": "w"
+ },
+ "112.184.50.195:1327": {
+  "ip": "112.184.50.195",
+  "port": 1327,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 15.3,
+  "log": "w"
+ },
+ "60.153.147.72:1677": {
+  "ip": "60.153.147.72",
+  "port": 1677,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 16.0,
+  "log": "w"
+ },
+ "114.43.172.8:995": {
+  "ip": "114.43.172.8",
+  "port": 995,
+  "proto": "tcp",
+  "cc": "TW",
+  "mbps": 16.1,
+  "log": "w"
+ },
+ "118.137.14.186:1488": {
+  "ip": "118.137.14.186",
+  "port": 1488,
+  "proto": "tcp",
+  "cc": "ID",
+  "mbps": 0.8,
+  "log": "w"
+ },
+ "211.229.123.240:995": {
+  "ip": "211.229.123.240",
+  "port": 995,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 17.3,
+  "log": "w"
+ },
+ "27.130.110.68:21656": {
+  "ip": "27.130.110.68",
+  "port": 21656,
+  "proto": "udp",
+  "cc": "TH",
+  "mbps": 17.1,
+  "log": "w"
+ },
+ "203.114.220.129:1764": {
+  "ip": "203.114.220.129",
+  "port": 1764,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 9.6,
+  "log": "w"
+ },
+ "121.130.138.116:1702": {
+  "ip": "121.130.138.116",
+  "port": 1702,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 16.3,
+  "log": "w"
+ },
+ "210.113.228.134:995": {
+  "ip": "210.113.228.134",
+  "port": 995,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 16.1,
+  "log": "w"
+ },
+ "220.126.80.113:995": {
+  "ip": "220.126.80.113",
+  "port": 995,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 16.0,
+  "log": "w"
+ },
+ "61.78.124.146:995": {
+  "ip": "61.78.124.146",
+  "port": 995,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 15.9,
+  "log": "w"
+ },
+ "183.89.46.119:1419": {
+  "ip": "183.89.46.119",
+  "port": 1419,
+  "proto": "udp",
+  "cc": "TH",
+  "mbps": 3.0,
+  "log": "w"
+ },
+ "59.16.246.203:1643": {
+  "ip": "59.16.246.203",
+  "port": 1643,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 16.3,
+  "log": "w"
+ },
+ "182.226.212.226:1917": {
+  "ip": "182.226.212.226",
+  "port": 1917,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 16.2,
+  "log": "w"
+ },
+ "210.216.247.186:995": {
+  "ip": "210.216.247.186",
+  "port": 995,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 15.3,
+  "log": "w"
+ },
+ "14.41.61.73:1513": {
+  "ip": "14.41.61.73",
+  "port": 1513,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 13.4,
+  "log": "w"
+ },
+ "59.143.36.99:1671": {
+  "ip": "59.143.36.99",
+  "port": 1671,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 0.6,
+  "log": "w"
+ },
+ "222.99.172.240:1864": {
+  "ip": "222.99.172.240",
+  "port": 1864,
+  "proto": "tcp",
+  "cc": "KR",
+  "mbps": 0.5,
+  "log": "w"
+ },
+ "133.32.131.105:7673": {
+  "ip": "133.32.131.105",
+  "port": 7673,
+  "proto": "udp",
+  "cc": "JP",
+  "mbps": 2.5,
+  "log": "w"
+ },
+ "133.149.208.5:1500": {
+  "ip": "133.149.208.5",
+  "port": 1500,
+  "proto": "tcp",
+  "cc": "JP",
+  "mbps": 0.6,
   "log": "w"
  }
 }
