@@ -5,6 +5,7 @@ on:
     - cron: '17 */6 * * *'
 permissions:
   contents: write
+  pages: write
 concurrency: check
 jobs:
   check:
@@ -17,6 +18,10 @@ jobs:
         run: curl -sSf -m 60 https://www.vpngate.net/api/iphone/ -o /tmp/list.csv || touch /tmp/list.csv
       - run: sudo python3 -B tools/check.py /tmp/list.csv pool.json && sudo chown "$USER" pool.json && python3 -B tools/make.py
       - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -A; git commit -qm 'New server check' && git push -q || echo 'nothing new'
+          git add -A; git commit -qm 'New server check' && git push -q || exit 0
+          # A push from a workflow does not rebuild the page by itself.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
