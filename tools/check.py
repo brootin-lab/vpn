@@ -33,7 +33,7 @@ def one(job):
         try:
             a = get('https://www.google.com/generate_204', '/dev/null', 12)
             if a and a[0] == '204':
-                b = get('https://speed.cloudflare.com/__down?bytes=2000000', '/dev/null', 12); r['state'] = 'works'; r['mbps'] = round(float(b[1]) * 8 / 1e6, 1) if len(b) > 1 and b[0] == '200' else 0
+                b = get('https://speed.cloudflare.com/__down?bytes=5000000', '/dev/null', 12); r['state'] = 'works'; r['mbps'] = round(float(b[1]) * 8 / 1e6, 1) if len(b) > 1 and b[0] == '200' else 0
         finally: subprocess.run(['ip', 'rule', 'del', 'from', ip, 'table', table])
         return r
     finally:
