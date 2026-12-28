@@ -33,10 +33,10 @@ def one(job):
         try:
             a = get('https://www.google.com/generate_204', '/dev/null', 12)
             if a and a[0] == '204':
-r['state'] = 'works'; r['mbps'] = 0; r['speed'] = ''
+                r['state'] = 'works'; r['mbps'] = 0; r['speed'] = ''
                 # The first site turns some addresses away, so another one gives the speed then.
                 for url in ('https://speed.cloudflare.com/__down?bytes=5000000', 'https://dl.google.com/android/repository/platform-tools_r35.0.2-linux.zip'):
-                    b = get(url, '/dev/null', 12); r['speed'] += ' ' + (b[0] if b else '-')
+                    b = get(url, '/dev/null', 12); r['speed'] += '/' + (b[0] if b else '-')
                     if len(b) > 1 and b[0] in ('200', '206'): r['mbps'] = round(float(b[1]) * 8 / 1e6, 1); break
         finally: subprocess.run(['ip', 'rule', 'del', 'from', ip, 'table', table])
         return r
