@@ -32,6 +32,7 @@ ol li:before{content:counter(n);width:32px;height:32px;border-radius:50%;backgro
 ol .b{margin-top:8px}
 .r{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 14px;padding:12px 0;border-bottom:1px solid #26231E}
 .r small{color:#B5AD9C;font-size:14px;display:block}.r i{display:block;height:5px;border-radius:3px;background:#2A2722;margin-top:6px;max-width:190px}.r i u{display:block;height:100%;border-radius:3px;background:#E3B341}
+#cc{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 8px}#cc button{padding:5px 14px}#cc button[aria-pressed=true]{background:#40331A;border-color:#E3B341;color:#F3D48A}#more{width:100%;margin-top:12px}
 details{border-bottom:1px solid #26231E;padding:12px 0}summary{cursor:pointer;font-weight:600;min-height:28px}details p{color:#D6CDB9;margin-top:6px}
 .note{background:#1D1C1B;border-radius:8px;padding:12px 15px;color:#D6CDB9;font-size:15px;margin-top:26px}
 footer{color:#B5AD9C;font-size:14px;margin-top:26px;text-align:center}
@@ -47,7 +48,7 @@ footer{color:#B5AD9C;font-size:14px;margin-top:26px;text-align:center}
 <h1 data-t="add"></h1><p id="sub" role="status"></p>
 <h2 data-t="how"></h2>
 <ol><li><div><b data-t="s1"></b><br><a class="b" href="https://apps.apple.com/app/openvpn-connect/id590379981" data-t="store"></a></div></li><li><div data-t="s2"></div></li><li><div data-t="s3"></div></li></ol>
-<h2 data-t="all"></h2><div id="list"></div>
+<h2 data-t="all"></h2><div id="cc" role="group"></div><div id="list"></div><button id="more" hidden></button>
 <h2 data-t="help"></h2><div id="faq"></div>
 <p class="note" data-t="note"></p>
 <footer><p data-t="by"></p></footer>
@@ -56,14 +57,14 @@ footer{color:#B5AD9C;font-size:14px;margin-top:26px;text-align:center}
 {
 const T={
 ar:{name:'زاش VPN',lang:'English',you:'جهازك',add:'أضف أسرع سيرفر',how:'أول مرة؟ ثلاث خطوات',s1:'نزّل تطبيق OpenVPN Connect المجاني',store:'افتح App Store',s2:'ارجع هنا واضغط الزر الذهبي. من قائمة المشاركة اختر OpenVPN، ثم اضغط ADD.',s3:'شغّل المفتاح بجانب السيرفر، ووافق على إضافة VPN للآيفون.',all:'السيرفرات المفحوصة',help:'إذا واجهتك مشكلة',
-note:'السيرفرات من مشروع VPN Gate، يديرها متطوعون وتحتفظ بسجلات. لا تستخدمها للبنك أو الحسابات المهمة.',by:'تطوير محمد الحراصي',get:'إضافة',mb:'ميجا',ok:(g,a)=>g===a?`نجح في كل الفحوصات (${a})`:`نجح في ${g} من ${a} فحوصات`,wait:'يجلب السيرفرات…',bad:'تعذّر جلب السيرفرات. تأكد من الإنترنت ثم حدّث الصفحة.',on:'آخر فحص',saved:'تم تنزيل الملف. افتحه من التنزيلات، ثم شاركه مع OpenVPN.',
+note:'السيرفرات من مشروع VPN Gate، يديرها متطوعون وتحتفظ بسجلات. لا تستخدمها للبنك أو الحسابات المهمة.',by:'تطوير محمد الحراصي',get:'إضافة',every:'الكل',more:n=>'عرض الباقي ('+n+')',mb:'ميجا',ok:(g,a)=>g===a?`نجح في كل الفحوصات (${a})`:`نجح في ${g} من ${a} فحوصات`,wait:'يجلب السيرفرات…',bad:'تعذّر جلب السيرفرات. تأكد من الإنترنت ثم حدّث الصفحة.',on:'آخر فحص',saved:'تم تنزيل الملف. افتحه من التنزيلات، ثم شاركه مع OpenVPN.',
 faq:[['ظهر Authentication Failed','السيرفر مشغول أو رفض الدخول الآن. جرّب سيرفرًا آخر من القائمة.'],['متصل، لكن المواقع لا تفتح','أوقف المفتاح وجرّب سيرفرًا آخر. وإذا كان الملف قديمًا، احذفه وأضف ملفًا جديدًا من هنا.'],['نزل الملف ولم يفتح التطبيق','افتح تطبيق الملفات، ثم التنزيلات. اضغط مطولًا على الملف، ثم مشاركة، ثم OpenVPN.'],['كيف أضع الصفحة في الشاشة الرئيسية؟','من زر المشاركة في Safari اختر «إضافة إلى الشاشة الرئيسية».']]},
 en:{name:'ZASH VPN',lang:'العربية',you:'Your device',add:'Add the fastest server',how:'First time? Three steps',s1:'Get the free OpenVPN Connect app',store:'Open the App Store',s2:'Come back here and press the gold button. Choose OpenVPN in the share menu, then press ADD.',s3:'Turn on the switch next to the server and allow the VPN on your iPhone.',all:'Checked servers',help:'If something goes wrong',
-note:'The servers belong to the VPN Gate project. Volunteers run them and keep logs. Do not use them for banking or important accounts.',by:'Developed by Mohammed Al Harrasi',get:'Add',mb:'Mbps',ok:(g,a)=>g===a?`Passed every check (${a})`:`Passed ${g} of ${a} checks`,wait:'Getting the servers…',bad:'Could not get the servers. Check your internet, then reload the page.',on:'Last check',saved:'The file is downloaded. Open it from Downloads, then share it with OpenVPN.',
+note:'The servers belong to the VPN Gate project. Volunteers run them and keep logs. Do not use them for banking or important accounts.',by:'Developed by Mohammed Al Harrasi',get:'Add',every:'All',more:n=>'Show the other '+n,mb:'Mbps',ok:(g,a)=>g===a?`Passed every check (${a})`:`Passed ${g} of ${a} checks`,wait:'Getting the servers…',bad:'Could not get the servers. Check your internet, then reload the page.',on:'Last check',saved:'The file is downloaded. Open it from Downloads, then share it with OpenVPN.',
 faq:[['It says Authentication Failed','The server is busy or refused for now. Try another one from the list.'],['Connected, but websites do not open','Turn the switch off and try another server. If the file is old, delete it and add a new one from here.'],['The file downloaded but the app did not open','Open the Files app, then Downloads. Hold the file, then choose Share, then OpenVPN.'],['How do I put this page on my Home Screen?','Press Share in Safari, then choose Add to Home Screen.']]}};
 const $=id=>document.getElementById(id),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
-let L='ar',data,state='wait';try{L=localStorage.getItem('zash-lang')||'ar'}catch{}
-const place=s=>new Intl.DisplayNames([L],{type:'region'}).of(s.cc)+' '+s.n;
+let L='ar',data,state='wait',cc='',full=false;const SHORT=10;try{L=localStorage.getItem('zash-lang')||'ar'}catch{}
+const land=c=>new Intl.DisplayNames([L],{type:'region'}).of(c),place=s=>land(s.cc)+' '+s.n;
 async function take(s){
   const url='profiles/'+encodeURIComponent(s.file);
   try{const r=await fetch(url,{cache:'no-cache'});if(!r.ok)throw 0;const f=new File([await r.blob()],s.file,{type:'application/x-openvpn-profile'});
@@ -79,7 +80,10 @@ function draw(){
   $('faq').replaceChildren(...t.faq.map(([q,a])=>{const d=el('details');d.append(el('summary','',q),el('p','',a));return d}));
   $('list').replaceChildren();$('go').disabled=!data;if(!data)return;const top=Math.max(...data.servers.map(s=>s.mbps));
   $('far').textContent=place(data.servers[0]);$('far').dir=$('you').dir=document.documentElement.dir;
-  $('list').append(...data.servers.map((s,i)=>{const r=el('div','r'),d=el('div'),b=el('button',i?'':'gold',t.get),bar=el('i'),u=el('u');u.style.width=Math.max(6,s.mbps/top*100)+'%';bar.append(u);b.setAttribute('aria-label',t.get+' '+place(s));b.onclick=()=>take(s);d.append(el('b','',place(s)),el('small','',Math.round(s.mbps)+' '+t.mb+' · '+t.ok(s.good,s.all)),bar);r.append(d,b);return r}));
+  const count={};for(const s of data.servers)count[s.cc]=(count[s.cc]||0)+1;
+  $('cc').replaceChildren(...['',...Object.keys(count).sort((a,b)=>count[b]-count[a])].map(c=>{const b=el('button','',(c?land(c):t.every)+' '+(c?count[c]:data.servers.length));b.setAttribute('aria-pressed',c===cc);b.onclick=()=>{cc=c;full=false;draw();$('cc').querySelector('[aria-pressed=true]').focus()};return b}));
+  const chosen=data.servers.filter(s=>!cc||s.cc===cc),rest=chosen.length-SHORT;$('more').hidden=full||rest<1;$('more').textContent=t.more(rest);$('more').onclick=()=>{full=true;draw()};
+  $('list').append(...(full?chosen:chosen.slice(0,SHORT)).map((s,i)=>{const r=el('div','r'),d=el('div'),b=el('button',i?'':'gold',t.get),bar=el('i'),u=el('u');u.style.width=Math.max(6,s.mbps/top*100)+'%';bar.append(u);b.setAttribute('aria-label',t.get+' '+place(s));b.onclick=()=>take(s);d.append(el('b','',place(s)),el('small','',Math.round(s.mbps)+' '+t.mb+' · '+t.ok(s.good,s.all)),bar);r.append(d,b);return r}));
 }
 $('lang').onclick=()=>{L=L==='ar'?'en':'ar';try{localStorage.setItem('zash-lang',L)}catch{}draw()};
 $('go').onclick=()=>data&&take(data.servers[0]);draw();

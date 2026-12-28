@@ -2,7 +2,7 @@ name: check servers
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '17 */3 * * *'
 permissions:
   contents: write
   pages: write
@@ -10,13 +10,13 @@ concurrency: check
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get install -y -q openvpn >/dev/null
-      - name: Newest list. Without it, only the servers known from before are checked
-        run: curl -sSf -m 60 https://www.vpngate.net/api/iphone/ -o /tmp/list.csv || touch /tmp/list.csv
-      - run: sudo python3 -B tools/check.py /tmp/list.csv pool.json && sudo chown "$USER" pool.json && python3 -B tools/make.py
+      - name: Newest lists. The site hands out another part of its servers each time. Without any, only the servers known from before are checked
+        run: for i in 1 2 3 4 5 6; do curl -sSf -m 60 https://www.vpngate.net/api/iphone/ -o /tmp/list$i.csv || touch /tmp/list$i.csv; sleep 5; done
+      - run: sudo python3 -B tools/check.py pool.json /tmp/list?.csv && sudo chown "$USER" pool.json && python3 -B tools/make.py
       - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}
