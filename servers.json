@@ -1,146 +1,154 @@
 {
- "checked": "2026-12-30T01:57:07Z",
+ "checked": "2026-12-30T10:52:28Z",
  "servers": [
-  {
-   "cc": "JP",
-   "n": 1,
-   "mbps": 23.0,
-   "good": 5,
-   "all": 5,
-   "file": "ZASH-Japan-1.ovpn"
-  },
   {
    "cc": "KR",
    "n": 1,
-   "mbps": 20.8,
-   "good": 11,
-   "all": 11,
+   "mbps": 19.4,
+   "good": 4,
+   "all": 4,
    "file": "ZASH-Korea-1.ovpn"
   },
   {
    "cc": "KR",
    "n": 2,
-   "mbps": 20.1,
-   "good": 11,
+   "mbps": 14.6,
+   "good": 12,
    "all": 12,
    "file": "ZASH-Korea-2.ovpn"
   },
   {
-   "cc": "KR",
-   "n": 3,
-   "mbps": 20.1,
-   "good": 7,
-   "all": 7,
-   "file": "ZASH-Korea-3.ovpn"
+   "cc": "JP",
+   "n": 1,
+   "mbps": 14.2,
+   "good": 4,
+   "all": 4,
+   "file": "ZASH-Japan-1.ovpn"
   },
   {
    "cc": "JP",
    "n": 2,
-   "mbps": 20.0,
+   "mbps": 14.1,
    "good": 7,
    "all": 7,
    "file": "ZASH-Japan-2.ovpn"
   },
   {
    "cc": "KR",
+   "n": 3,
+   "mbps": 13.9,
+   "good": 12,
+   "all": 12,
+   "file": "ZASH-Korea-3.ovpn"
+  },
+  {
+   "cc": "KR",
    "n": 4,
-   "mbps": 18.3,
-   "good": 7,
-   "all": 7,
+   "mbps": 13.6,
+   "good": 4,
+   "all": 4,
    "file": "ZASH-Korea-4.ovpn"
   },
   {
    "cc": "KR",
    "n": 5,
-   "mbps": 17.8,
+   "mbps": 13.4,
    "good": 12,
    "all": 12,
    "file": "ZASH-Korea-5.ovpn"
   },
   {
-   "cc": "JP",
-   "n": 3,
-   "mbps": 17.5,
-   "good": 6,
-   "all": 6,
-   "file": "ZASH-Japan-3.ovpn"
-  },
-  {
-   "cc": "JP",
-   "n": 4,
-   "mbps": 15.2,
-   "good": 8,
-   "all": 8,
-   "file": "ZASH-Japan-4.ovpn"
-  },
-  {
    "cc": "KR",
    "n": 6,
-   "mbps": 14.6,
-   "good": 12,
+   "mbps": 13.3,
+   "good": 9,
    "all": 12,
    "file": "ZASH-Korea-6.ovpn"
   },
   {
    "cc": "KR",
    "n": 7,
-   "mbps": 14.5,
+   "mbps": 13.3,
    "good": 9,
    "all": 9,
    "file": "ZASH-Korea-7.ovpn"
   },
   {
-   "cc": "JP",
-   "n": 5,
-   "mbps": 14.4,
-   "good": 6,
-   "all": 6,
-   "file": "ZASH-Japan-5.ovpn"
-  },
-  {
    "cc": "KR",
    "n": 8,
-   "mbps": 13.6,
-   "good": 9,
+   "mbps": 12.0,
+   "good": 11,
    "all": 12,
    "file": "ZASH-Korea-8.ovpn"
   },
   {
-   "cc": "JP",
-   "n": 6,
-   "mbps": 13.0,
-   "good": 12,
-   "all": 12,
-   "file": "ZASH-Japan-6.ovpn"
-  },
-  {
    "cc": "KR",
    "n": 9,
-   "mbps": 10.5,
-   "good": 9,
-   "all": 9,
+   "mbps": 11.5,
+   "good": 12,
+   "all": 12,
    "file": "ZASH-Korea-9.ovpn"
+  },
+  {
+   "cc": "JP",
+   "n": 3,
+   "mbps": 11.1,
+   "good": 12,
+   "all": 12,
+   "file": "ZASH-Japan-3.ovpn"
   },
   {
    "cc": "KR",
    "n": 10,
-   "mbps": 2.4,
-   "good": 6,
-   "all": 6,
+   "mbps": 11.1,
+   "good": 10,
+   "all": 10,
    "file": "ZASH-Korea-10.ovpn"
+  },
+  {
+   "cc": "JP",
+   "n": 4,
+   "mbps": 10.9,
+   "good": 9,
+   "all": 9,
+   "file": "ZASH-Japan-4.ovpn"
   },
   {
    "cc": "KR",
    "n": 11,
-   "mbps": 22.0,
-   "good": 3,
-   "all": 3,
+   "mbps": 10.5,
+   "good": 4,
+   "all": 4,
    "file": "ZASH-Korea-11.ovpn"
+  },
+  {
+   "cc": "JP",
+   "n": 5,
+   "mbps": 10.4,
+   "good": 12,
+   "all": 12,
+   "file": "ZASH-Japan-5.ovpn"
+  },
+  {
+   "cc": "VN",
+   "n": 1,
+   "mbps": 10.0,
+   "good": 4,
+   "all": 4,
+   "file": "ZASH-Vietnam-1.ovpn"
+  },
+  {
+   "cc": "JP",
+   "n": 6,
+   "mbps": 9.1,
+   "good": 6,
+   "all": 6,
+   "file": "ZASH-Japan-6.ovpn"
   },
   {
    "cc": "KR",
    "n": 12,
-   "mbps": 20.2,
+   "mbps": 14.8,
    "good": 3,
    "all": 3,
    "file": "ZASH-Korea-12.ovpn"
@@ -148,7 +156,7 @@
   {
    "cc": "KR",
    "n": 13,
-   "mbps": 15.0,
+   "mbps": 13.8,
    "good": 3,
    "all": 3,
    "file": "ZASH-Korea-13.ovpn"
@@ -156,79 +164,31 @@
   {
    "cc": "KR",
    "n": 14,
-   "mbps": 13.0,
+   "mbps": 12.8,
    "good": 3,
    "all": 3,
    "file": "ZASH-Korea-14.ovpn"
   },
   {
-   "cc": "KR",
-   "n": 15,
-   "mbps": 12.2,
-   "good": 3,
-   "all": 3,
-   "file": "ZASH-Korea-15.ovpn"
-  },
-  {
-   "cc": "VN",
+   "cc": "SA",
    "n": 1,
-   "mbps": 9.0,
+   "mbps": 10.6,
    "good": 3,
    "all": 3,
-   "file": "ZASH-Vietnam-1.ovpn"
+   "file": "ZASH-Saudi-1.ovpn"
   },
   {
    "cc": "JP",
    "n": 7,
-   "mbps": 6.6,
+   "mbps": 8.7,
    "good": 3,
    "all": 3,
    "file": "ZASH-Japan-7.ovpn"
   },
   {
-   "cc": "KR",
-   "n": 16,
-   "mbps": 6.4,
-   "good": 3,
-   "all": 3,
-   "file": "ZASH-Korea-16.ovpn"
-  },
-  {
-   "cc": "KR",
-   "n": 17,
-   "mbps": 2.1,
-   "good": 3,
-   "all": 3,
-   "file": "ZASH-Korea-17.ovpn"
-  },
-  {
-   "cc": "KR",
-   "n": 18,
-   "mbps": 19.8,
-   "good": 2,
-   "all": 2,
-   "file": "ZASH-Korea-18.ovpn"
-  },
-  {
-   "cc": "KR",
-   "n": 19,
-   "mbps": 17.5,
-   "good": 2,
-   "all": 2,
-   "file": "ZASH-Korea-19.ovpn"
-  },
-  {
-   "cc": "KR",
-   "n": 20,
-   "mbps": 15.9,
-   "good": 2,
-   "all": 2,
-   "file": "ZASH-Korea-20.ovpn"
-  },
-  {
    "cc": "JP",
    "n": 8,
-   "mbps": 12.3,
+   "mbps": 15.3,
    "good": 2,
    "all": 2,
    "file": "ZASH-Japan-8.ovpn"
@@ -236,23 +196,15 @@
   {
    "cc": "JP",
    "n": 9,
-   "mbps": 12.1,
+   "mbps": 14.2,
    "good": 2,
    "all": 2,
    "file": "ZASH-Japan-9.ovpn"
   },
   {
-   "cc": "KR",
-   "n": 21,
-   "mbps": 10.2,
-   "good": 2,
-   "all": 2,
-   "file": "ZASH-Korea-21.ovpn"
-  },
-  {
    "cc": "JP",
    "n": 10,
-   "mbps": 6.1,
+   "mbps": 12.7,
    "good": 2,
    "all": 2,
    "file": "ZASH-Japan-10.ovpn"
@@ -260,202 +212,282 @@
   {
    "cc": "JP",
    "n": 11,
-   "mbps": 3.1,
+   "mbps": 12.6,
    "good": 2,
    "all": 2,
    "file": "ZASH-Japan-11.ovpn"
   },
   {
-   "cc": "TH",
-   "n": 1,
-   "mbps": 17.0,
-   "good": 1,
-   "all": 1,
-   "file": "ZASH-Thailand-1.ovpn"
-  },
-  {
-   "cc": "TH",
-   "n": 2,
-   "mbps": 15.2,
-   "good": 1,
-   "all": 1,
-   "file": "ZASH-Thailand-2.ovpn"
-  },
-  {
-   "cc": "KR",
-   "n": 22,
-   "mbps": 20.8,
-   "good": 7,
-   "all": 8,
-   "file": "ZASH-Korea-22.ovpn"
-  },
-  {
-   "cc": "KR",
-   "n": 23,
-   "mbps": 20.3,
-   "good": 11,
-   "all": 12,
-   "file": "ZASH-Korea-23.ovpn"
-  },
-  {
    "cc": "JP",
    "n": 12,
-   "mbps": 19.1,
-   "good": 8,
-   "all": 9,
+   "mbps": 12.0,
+   "good": 2,
+   "all": 2,
    "file": "ZASH-Japan-12.ovpn"
   },
   {
    "cc": "KR",
-   "n": 24,
-   "mbps": 17.8,
-   "good": 11,
-   "all": 12,
-   "file": "ZASH-Korea-24.ovpn"
-  },
-  {
-   "cc": "KR",
-   "n": 25,
-   "mbps": 17.1,
-   "good": 8,
-   "all": 9,
-   "file": "ZASH-Korea-25.ovpn"
+   "n": 15,
+   "mbps": 9.7,
+   "good": 2,
+   "all": 2,
+   "file": "ZASH-Korea-15.ovpn"
   },
   {
    "cc": "JP",
    "n": 13,
-   "mbps": 15.9,
-   "good": 7,
-   "all": 8,
+   "mbps": 8.5,
+   "good": 2,
+   "all": 2,
    "file": "ZASH-Japan-13.ovpn"
   },
   {
    "cc": "JP",
    "n": 14,
-   "mbps": 14.5,
-   "good": 7,
-   "all": 8,
+   "mbps": 5.3,
+   "good": 2,
+   "all": 2,
    "file": "ZASH-Japan-14.ovpn"
   },
   {
-   "cc": "VN",
-   "n": 2,
-   "mbps": 12.7,
-   "good": 6,
-   "all": 7,
-   "file": "ZASH-Vietnam-2.ovpn"
+   "cc": "KR",
+   "n": 16,
+   "mbps": 2.1,
+   "good": 2,
+   "all": 2,
+   "file": "ZASH-Korea-16.ovpn"
+  },
+  {
+   "cc": "DE",
+   "n": 1,
+   "mbps": 16.4,
+   "good": 1,
+   "all": 1,
+   "file": "ZASH-Germany-1.ovpn"
+  },
+  {
+   "cc": "RO",
+   "n": 1,
+   "mbps": 7.8,
+   "good": 1,
+   "all": 1,
+   "file": "ZASH-RO-1.ovpn"
+  },
+  {
+   "cc": "KR",
+   "n": 17,
+   "mbps": 14.2,
+   "good": 9,
+   "all": 10,
+   "file": "ZASH-Korea-17.ovpn"
+  },
+  {
+   "cc": "KR",
+   "n": 18,
+   "mbps": 14.0,
+   "good": 8,
+   "all": 9,
+   "file": "ZASH-Korea-18.ovpn"
+  },
+  {
+   "cc": "KR",
+   "n": 19,
+   "mbps": 13.7,
+   "good": 9,
+   "all": 12,
+   "file": "ZASH-Korea-19.ovpn"
   },
   {
    "cc": "JP",
    "n": 15,
-   "mbps": 12.6,
-   "good": 6,
-   "all": 7,
+   "mbps": 13.5,
+   "good": 8,
+   "all": 9,
    "file": "ZASH-Japan-15.ovpn"
   },
   {
    "cc": "JP",
    "n": 16,
-   "mbps": 20.8,
-   "good": 5,
-   "all": 6,
+   "mbps": 13.3,
+   "good": 7,
+   "all": 8,
    "file": "ZASH-Japan-16.ovpn"
+  },
+  {
+   "cc": "KR",
+   "n": 20,
+   "mbps": 13.2,
+   "good": 10,
+   "all": 12,
+   "file": "ZASH-Korea-20.ovpn"
+  },
+  {
+   "cc": "KR",
+   "n": 21,
+   "mbps": 11.7,
+   "good": 7,
+   "all": 8,
+   "file": "ZASH-Korea-21.ovpn"
   },
   {
    "cc": "JP",
    "n": 17,
-   "mbps": 2.6,
-   "good": 5,
-   "all": 6,
+   "mbps": 11.5,
+   "good": 8,
+   "all": 12,
    "file": "ZASH-Japan-17.ovpn"
   },
   {
-   "cc": "ID",
-   "n": 1,
-   "mbps": 2.4,
-   "good": 5,
-   "all": 6,
-   "file": "ZASH-Indonesia-1.ovpn"
+   "cc": "KR",
+   "n": 22,
+   "mbps": 11.4,
+   "good": 11,
+   "all": 12,
+   "file": "ZASH-Korea-22.ovpn"
+  },
+  {
+   "cc": "KR",
+   "n": 23,
+   "mbps": 11.2,
+   "good": 11,
+   "all": 12,
+   "file": "ZASH-Korea-23.ovpn"
+  },
+  {
+   "cc": "KR",
+   "n": 24,
+   "mbps": 10.3,
+   "good": 7,
+   "all": 8,
+   "file": "ZASH-Korea-24.ovpn"
   },
   {
    "cc": "JP",
    "n": 18,
-   "mbps": 14.3,
-   "good": 4,
-   "all": 5,
+   "mbps": 9.9,
+   "good": 7,
+   "all": 8,
    "file": "ZASH-Japan-18.ovpn"
+  },
+  {
+   "cc": "KR",
+   "n": 25,
+   "mbps": 9.7,
+   "good": 11,
+   "all": 12,
+   "file": "ZASH-Korea-25.ovpn"
   },
   {
    "cc": "JP",
    "n": 19,
-   "mbps": 11.2,
-   "good": 4,
-   "all": 5,
+   "mbps": 8.8,
+   "good": 9,
+   "all": 11,
    "file": "ZASH-Japan-19.ovpn"
   },
   {
    "cc": "JP",
    "n": 20,
-   "mbps": 20.5,
-   "good": 10,
+   "mbps": 5.1,
+   "good": 9,
    "all": 12,
    "file": "ZASH-Japan-20.ovpn"
   },
   {
    "cc": "JP",
    "n": 21,
-   "mbps": 19.2,
-   "good": 7,
-   "all": 11,
+   "mbps": 16.0,
+   "good": 6,
+   "all": 7,
    "file": "ZASH-Japan-21.ovpn"
   },
   {
    "cc": "JP",
    "n": 22,
-   "mbps": 18.8,
-   "good": 3,
-   "all": 4,
+   "mbps": 15.4,
+   "good": 6,
+   "all": 7,
    "file": "ZASH-Japan-22.ovpn"
   },
   {
    "cc": "JP",
    "n": 23,
-   "mbps": 17.2,
-   "good": 8,
-   "all": 12,
+   "mbps": 2.1,
+   "good": 6,
+   "all": 7,
    "file": "ZASH-Japan-23.ovpn"
   },
   {
    "cc": "JP",
    "n": 24,
-   "mbps": 16.6,
-   "good": 8,
-   "all": 10,
+   "mbps": 2.0,
+   "good": 6,
+   "all": 7,
    "file": "ZASH-Japan-24.ovpn"
   },
   {
    "cc": "JP",
    "n": 25,
-   "mbps": 16.4,
-   "good": 8,
-   "all": 11,
+   "mbps": 9.6,
+   "good": 5,
+   "all": 6,
    "file": "ZASH-Japan-25.ovpn"
   },
   {
    "cc": "TH",
-   "n": 3,
-   "mbps": 7.6,
-   "good": 3,
-   "all": 4,
-   "file": "ZASH-Thailand-3.ovpn"
+   "n": 1,
+   "mbps": 16.0,
+   "good": 4,
+   "all": 5,
+   "file": "ZASH-Thailand-1.ovpn"
   },
   {
-   "cc": "CA",
+   "cc": "NZ",
    "n": 1,
-   "mbps": 3.1,
-   "good": 7,
-   "all": 11,
-   "file": "ZASH-Canada-1.ovpn"
+   "mbps": 18.8,
+   "good": 3,
+   "all": 4,
+   "file": "ZASH-NZ-1.ovpn"
+  },
+  {
+   "cc": "FR",
+   "n": 1,
+   "mbps": 23.8,
+   "good": 2,
+   "all": 3,
+   "file": "ZASH-France-1.ovpn"
+  },
+  {
+   "cc": "TH",
+   "n": 2,
+   "mbps": 15.8,
+   "good": 2,
+   "all": 3,
+   "file": "ZASH-Thailand-2.ovpn"
+  },
+  {
+   "cc": "BY",
+   "n": 1,
+   "mbps": 16.8,
+   "good": 2,
+   "all": 4,
+   "file": "ZASH-BY-1.ovpn"
+  },
+  {
+   "cc": "BY",
+   "n": 2,
+   "mbps": 14.6,
+   "good": 2,
+   "all": 4,
+   "file": "ZASH-BY-2.ovpn"
+  },
+  {
+   "cc": "TH",
+   "n": 3,
+   "mbps": 3.5,
+   "good": 5,
+   "all": 9,
+   "file": "ZASH-Thailand-3.ovpn"
   }
  ]
 }
